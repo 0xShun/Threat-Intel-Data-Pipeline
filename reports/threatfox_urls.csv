@@ -1,158 +1,254 @@
-2026-12-01 08:57:36,Mirai,url,http://103.116.52.140/aarch64,#aarch64 #hg532 #oxy,https://threatfox.abuse.ch/ioc/2063140/
-2026-12-01 08:57:37,Mirai,url,http://103.116.52.140/arm5,#arm5 #hg532 #oxy,https://threatfox.abuse.ch/ioc/2063139/
-2026-12-01 08:57:37,Mirai,url,http://103.116.52.140/arm6,#arm6 #hg532 #oxy,https://threatfox.abuse.ch/ioc/2063138/
-2026-12-01 08:57:39,Mirai,url,http://103.116.52.140/arm7,#arm7 #hg532 #oxy,https://threatfox.abuse.ch/ioc/2063137/
-2026-12-01 08:57:39,Mirai,url,http://103.116.52.140/loader.sh,#hg532 #Loader #oxy,https://threatfox.abuse.ch/ioc/2063134/
-2026-12-01 08:57:39,Mirai,url,http://103.116.52.140/mips,#hg532 #MIPS #oxy,https://threatfox.abuse.ch/ioc/2063135/
-2026-12-01 08:57:38,Mirai,url,http://103.116.52.140/mpsl,#hg532 #mpsl #oxy,https://threatfox.abuse.ch/ioc/2063136/
-2026-12-01 08:57:35,Mirai,url,http://103.116.52.140/x86,#hg532 #oxy #x86,https://threatfox.abuse.ch/ioc/2063141/
-2026-12-01 08:57:35,Mirai,url,http://103.116.52.140/x86_64,#hg532 #oxy #x86_64,https://threatfox.abuse.ch/ioc/2063142/
-2026-12-01 06:18:17,Mirai,url,http://103.94.142.201:54112/i,#elf #IoT,https://honeylabs.net/lookup/103.94.142.201
+2026-12-02 06:43:00,Mirai,url,http://103.116.52.140/m68k,#elf #elf-m4 #Mirai,https://bazaar.abuse.ch/sample/fa8addf96441bfbbe0e104fa01d1aebd6567ce95dbcd4f01a0d9966203700b63/
+2026-12-02 06:42:58,Mirai,url,http://103.116.52.140/ppc,#elf #Mirai #ppc,https://bazaar.abuse.ch/sample/f1ad4d688b51f94f1127bbd37548149607d45c9d8476eb17821e13b982c1342b/
+2026-12-02 06:42:57,Mirai,url,http://103.116.52.140/sh4,#elf #Mirai #sh4,https://bazaar.abuse.ch/sample/7518fc4953ff77adea00d120012cd4b5c849bb97f735b61b1b4c2e8922bb37f1/
+2026-12-02 09:27:56,VShell,url,http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=tcp&a=w32&stage=true,#Malaysia #stager #Vshell,https://threatfox.abuse.ch/ioc/2065525/
+2026-12-02 09:27:55,VShell,url,http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=tcp&a=w64&stage=true,#Malaysia #stager #Vshell,https://threatfox.abuse.ch/ioc/2065528/
+2026-12-02 09:27:56,VShell,url,http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=ws&a=w32&stage=true,#Malaysia #stager #Vshell,https://threatfox.abuse.ch/ioc/2065527/
+2026-12-02 09:27:54,VShell,url,http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=ws&a=w64&stage=true,#Malaysia #pe #Vshell,https://threatfox.abuse.ch/ioc/2065532/
+2026-12-02 09:27:56,VShell,url,http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=tcp&a=w32&stage=true,#Malaysia #stager #Vshell,https://threatfox.abuse.ch/ioc/2065526/
+2026-12-02 09:27:55,VShell,url,http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=tcp&a=w64&stage=true,#Malaysia #stager #Vshell,https://threatfox.abuse.ch/ioc/2065529/
+2026-12-02 09:27:54,VShell,url,http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=ws&a=w32&stage=true,#Malaysia #stager #Vshell,https://threatfox.abuse.ch/ioc/2065531/
+2026-12-02 09:27:55,VShell,url,http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=ws&a=w64&stage=true,#Malaysia #stager #Vshell,https://threatfox.abuse.ch/ioc/2065530/
+2026-12-02 06:44:38,Remcos,url,http://104.168.115.68/httpswww.mckinsey.comcapabilitiesstrategy-and-corporate-financeour-insightsfive-forces-reshaping-the-global-economy-mckinsey-global-survey,#PayloadDelivery #RAT #remcos #RemcosRAT #xls,https://bazaar.abuse.ch/sample/7515de7b1080de632def84f9c9d7c151360cc3eca1ca7036d00b5fc06aa3161c/
+2026-12-02 10:23:01,VShell,url,http://110.173.53.101/?h=110.173.53.101&p=80&t=ws&a=a32&stage=true,#elf #Hong Kong #Vshell,https://threatfox.abuse.ch/ioc/2065588/
+2026-12-02 10:23:02,VShell,url,http://110.173.53.99/?h=110.173.53.99&p=80&t=ws&a=a32&stage=true,#elf #Hong Kong #Vshell,https://threatfox.abuse.ch/ioc/2065587/
 2026-12-02 00:19:12,Mirai,url,http://110.186.230.238:42394/bin.sh,#elf #IoT,https://honeylabs.net/lookup/110.186.230.238
+2026-12-02 06:20:59,Mirai,url,http://110.186.230.238:42394/i,#elf #IoT,https://honeylabs.net/lookup/110.186.230.238
+2026-12-02 10:22:51,VShell,url,http://110.40.157.86:8088/?h=110.40.157.86&p=8088&t=ws&a=a32&stage=true,#China #elf #Vshell,https://threatfox.abuse.ch/ioc/2065606/
+2026-12-02 08:57:35,Stealc,url,http://111.90.145.233,,https://threatfox.abuse.ch/ioc/2065512/
+2026-12-02 06:20:59,Mozi,url,http://112.252.254.6:38261/bin.sh,#elf #IoT,https://honeylabs.net/lookup/112.252.254.6
+2026-12-02 06:20:58,Mozi,url,http://112.252.254.6:38261/i,#elf #IoT,https://honeylabs.net/lookup/112.252.254.6
+2026-12-02 06:21:00,Mirai,url,http://113.230.92.254:33570/i,#elf #IoT,https://honeylabs.net/lookup/113.230.92.254
 2026-12-01 18:19:55,Mirai,url,http://113.231.211.218:42206/i,#elf #IoT,https://honeylabs.net/lookup/113.231.211.218
-2026-12-02 00:17:45,Mozi,url,http://114.159.242.115:46662/Mozi.m,#botnet #http-alt #IoT #linux #Mozi,https://threatfox.abuse.ch/ioc/2064655/
-2026-12-01 12:19:32,Mozi,url,http://115.58.134.14:51993/bin.sh,#elf #IoT,https://honeylabs.net/lookup/115.58.134.14
+2026-12-02 06:43:39,Unknown RAT,url,http://114.132.227.144:8084/?a=m64&h=114.132.227.144&t=ws_&p=8084,#arm64 #golang #Mach-O #macOS #Websocket,https://bazaar.abuse.ch/sample/cbb2e7cca3fa562de8a2d95e48e18af051a501d30fadfdf7c9d9e1442c1acab9/
+2026-12-02 05:55:46,Mozi,url,http://114.159.242.115:46662/Mozi.m,#botnet #http-alt #IoT #linux #Mozi,https://threatfox.abuse.ch/ioc/2064655/
+2026-12-02 06:42:50,Mirai,url,http://116.140.12.235:56289/ri/la.bot.armv7l,#ARM #elf #Mirai,https://bazaar.abuse.ch/sample/12013662c71da69de977c04cd7021f13a70cf7bed4ca6c82acbc100464d4b0ef/
 2026-12-02 00:19:12,Mozi,url,http://119.30.118.117:42389/Mozi.a,#elf #IoT #Mozi,https://honeylabs.net/lookup/119.30.118.117
-2026-12-01 06:18:16,Mirai,url,http://123.188.119.38:45329/bin.sh,#elf #IoT,https://honeylabs.net/lookup/123.188.119.38
-2026-12-01 06:18:14,Mirai,url,http://123.188.119.38:45329/i,#elf #IoT,https://honeylabs.net/lookup/123.188.119.38
-2026-12-01 12:19:30,Mozi,url,http://123.4.198.159:45658/i,#elf #IoT,https://honeylabs.net/lookup/123.4.198.159
+2026-12-02 10:23:04,VShell,url,http://119.42.148.189:8081/?h=119.42.148.189&p=8081&t=ws&a=a32&stage=true,#elf #Hong Kong #Vshell,https://threatfox.abuse.ch/ioc/2065585/
+2026-12-02 10:23:02,VShell,url,http://120.24.31.212:443/?h=120.24.31.212&p=443&t=tcp&a=w32&stage=true,#China #pe #Vshell,https://threatfox.abuse.ch/ioc/2065586/
+2026-12-02 10:23:01,VShell,url,http://120.24.31.212:443/?h=120.24.31.212&p=443&t=ws&a=w32&stage=true,#China #pe #Vshell,https://threatfox.abuse.ch/ioc/2065589/
+2026-12-02 10:22:55,VShell,url,http://120.26.236.53:443/?h=120.26.236.53&p=443&t=tcp&a=w32&stage=true,#China #pe #Vshell,https://threatfox.abuse.ch/ioc/2065599/
+2026-12-02 10:22:54,VShell,url,http://120.26.236.53:443/?h=120.26.236.53&p=443&t=tcp&a=w64&stage=true,#China #pe #Vshell,https://threatfox.abuse.ch/ioc/2065600/
+2026-12-02 10:23:01,VShell,url,http://124.222.104.163:8084/?h=124.222.104.163&p=8084&t=ws&a=l64&stage=true,#China #elf #Vshell,https://threatfox.abuse.ch/ioc/2065590/
 2026-12-02 00:19:11,Mirai,url,http://124.6.169.46:56550/i,#elf #IoT,https://honeylabs.net/lookup/124.6.169.46
-2026-12-01 09:37:26,Stadia,url,http://13.143.132.220/,,https://threatfox.abuse.ch/ioc/2063164/
+2026-12-02 06:21:03,Mozi,url,http://125.40.78.208:38023/bin.sh,#elf #IoT,https://honeylabs.net/lookup/125.40.78.208
+2026-12-02 06:21:01,Mozi,url,http://125.40.78.208:38023/i,#elf #IoT,https://honeylabs.net/lookup/125.40.78.208
+2026-12-02 10:22:51,VShell,url,http://13.207.76.82:443/?h=13.207.76.82&p=443&t=ws&a=w32&stage=true,#pe #Vshell,https://threatfox.abuse.ch/ioc/2065608/
+2026-12-02 10:22:52,VShell,url,http://13.207.76.82:443/?h=13.207.76.82&p=443&t=ws&a=w64&stage=true,#pe #Vshell,https://threatfox.abuse.ch/ioc/2065605/
+2026-12-02 06:45:25,Mirai,url,http://141.98.10.187/d296909294db60bd/armv7,#elf #linux #Mirai,https://bazaar.abuse.ch/sample/bfd77ecb2336d7e6262e8c3e9d12c7520f974d3723201427f91911877acbd6b3/
+2026-12-02 06:45:26,Mirai,url,http://141.98.10.187/d296909294db60bd/i686,#elf #linux #Mirai,https://bazaar.abuse.ch/sample/9e000ecc609550239cdf6c88fde0b5d1bf8e81d15f0aa1853499965399e201e0/
+2026-12-02 06:44:11,Remcos,url,http://143.246.203.235:8080/rdp/shell_remcos.bin,#RAT #RemcosRAT #sideload #vbs,https://bazaar.abuse.ch/sample/1d0833d552f2f8cfa2ac5b9622be53bc0e0ad49112fe4c2dbbf186a8e8389ac6/
+2026-12-02 06:44:13,Remcos,url,http://143.246.203.235:8086/deliver.vbs,#RAT #RemcosRAT #sideload #vbs,https://bazaar.abuse.ch/sample/1d0833d552f2f8cfa2ac5b9622be53bc0e0ad49112fe4c2dbbf186a8e8389ac6/
+2026-12-02 06:44:29,Quasar RAT,url,http://144.225.109.87/manifest.json,#c2 #QuasarRAT #RAT,https://bazaar.abuse.ch/sample/bb0abcb462379d5f89cbdad87573bd609bf90603c5de8fde6a548189aa8f77c5/
+2026-12-02 06:44:22,Quasar RAT,url,http://144.225.109.87/payload-tls.bin,#Loader #QuasarRAT #RAT,https://bazaar.abuse.ch/sample/bb0abcb462379d5f89cbdad87573bd609bf90603c5de8fde6a548189aa8f77c5/
 2026-12-01 18:19:54,Mirai,url,http://163.142.86.100:50864/i,#elf #IoT,https://honeylabs.net/lookup/163.142.86.100
-2026-12-01 08:57:31,Unknown malware,url,http://172.104.251.76/atomic.x86,#CVE-2023-1389 #luci #tplink,https://threatfox.abuse.ch/ioc/2063149/
-2026-12-01 12:19:31,Mirai,url,http://182.113.204.116:38784/i,#elf #IoT,https://honeylabs.net/lookup/182.113.204.116
-2026-12-01 06:18:15,Mozi,url,http://182.126.115.63:41969/i,#elf #IoT,https://honeylabs.net/lookup/182.126.115.63
-2026-12-01 07:43:21,BTMOB RAT,url,http://190.102.42.119/yaarsa/private/log_error.php,#Android #apk #Argentina #banker #BTMOB #RAT #Visa,https://www.virustotal.com/gui/file/fa49c318c1a30b3337b91b5a93fc41362a58eb08ced9f9d7fc7ac8597f569eed
-2026-12-01 07:43:22,BTMOB RAT,url,http://190.102.42.119/yaarsa/private/yarsap_80541.php,#Android #apk #Argentina #banker #BTMOB #RAT #Visa,https://www.virustotal.com/gui/file/fa49c318c1a30b3337b91b5a93fc41362a58eb08ced9f9d7fc7ac8597f569eed
-2026-12-01 09:37:24,Stadia,url,http://193.148.57.111/,,https://threatfox.abuse.ch/ioc/2063169/
-2026-12-01 09:37:23,Stadia,url,http://193.148.57.28/,,https://threatfox.abuse.ch/ioc/2063175/
-2026-12-01 09:37:26,Stadia,url,http://194.35.226.140/,,https://threatfox.abuse.ch/ioc/2063165/
-2026-12-01 09:37:25,Stadia,url,http://2.26.124.104/,,https://threatfox.abuse.ch/ioc/2063170/
-2026-12-01 09:37:27,Stadia,url,http://2.26.150.166/,,https://threatfox.abuse.ch/ioc/2063163/
-2026-12-01 09:37:24,Stadia,url,http://2.26.225.255/,,https://threatfox.abuse.ch/ioc/2063168/
-2026-12-01 06:18:15,Mirai,url,http://201.159.91.2:51087/i,#elf #IoT,https://honeylabs.net/lookup/201.159.91.2
-2026-12-01 06:18:17,Mozi,url,http://203.101.186.131:59860/Mozi.m,#elf #IoT #Mozi,https://honeylabs.net/lookup/203.101.186.131
-2026-12-01 12:19:31,Mozi,url,http://218.72.25.25:58475/Mozi.m,#elf #IoT #Mozi,https://honeylabs.net/lookup/218.72.25.25
-2026-12-01 06:18:14,Mozi,url,http://223.123.72.19:44260/Mozi.m,#elf #IoT #Mozi,https://honeylabs.net/lookup/223.123.72.19
-2026-12-01 09:37:27,Stadia,url,http://31.77.116.92/,,https://threatfox.abuse.ch/ioc/2063162/
-2026-12-01 08:57:31,Unknown malware,url,http://45.198.224.130/syn/f5_arm,#ADB #Android #DDoS,https://threatfox.abuse.ch/ioc/2063150/
-2026-12-01 08:57:34,Mirai,url,http://5.149.253.211/curl.sh,#Jackskid #Mirai #telnet,https://threatfox.abuse.ch/ioc/2063144/
-2026-12-01 08:57:33,Mirai,url,http://5.149.253.211/d/arm5,#arm5 #Jackskid #Mirai,https://threatfox.abuse.ch/ioc/2063145/
-2026-12-01 08:57:34,Mirai,url,http://5.149.253.211/d/arm7,#arm7 #Jackskid #Mirai,https://threatfox.abuse.ch/ioc/2063146/
-2026-12-01 08:57:32,Mirai,url,http://5.149.253.211/d/mips,#Jackskid #MIPS #Mirai,https://threatfox.abuse.ch/ioc/2063147/
-2026-12-01 08:57:32,Mirai,url,http://5.149.253.211/d/mipsel,#Jackskid #mipsel #Mirai,https://threatfox.abuse.ch/ioc/2063148/
-2026-12-01 08:57:35,Mirai,url,http://5.149.253.211/wget.sh,#Jackskid #Mirai #telnet,https://threatfox.abuse.ch/ioc/2063143/
-2026-12-01 12:19:30,Mirai,url,http://60.209.229.45:53237/i,#elf #IoT,https://honeylabs.net/lookup/60.209.229.45
-2026-12-01 06:18:16,Mozi,url,http://60.211.102.189:43895/bin.sh,#elf #IoT,https://honeylabs.net/lookup/60.211.102.189
-2026-12-01 06:18:13,Mozi,url,http://60.211.102.189:43895/i,#elf #IoT,https://honeylabs.net/lookup/60.211.102.189
-2026-12-01 06:18:17,Mozi,url,http://72.255.32.84:52846/Mozi.7,#elf #IoT #Mozi,https://honeylabs.net/lookup/72.255.32.84
-2026-12-01 12:48:53,Mirai,url,http://77.239.124.117:48180/spider.aarch64,#aarch64 #genddos #Spider,https://threatfox.abuse.ch/ioc/2063347/
-2026-12-01 12:48:52,Mirai,url,http://77.239.124.117:48180/spider.armv6l,#armv6l #genddos #Spider,https://threatfox.abuse.ch/ioc/2063348/
-2026-12-01 12:48:52,Mirai,url,http://77.239.124.117:48180/spider.armv7l,#armv7l #genddos #Spider,https://threatfox.abuse.ch/ioc/2063349/
-2026-12-01 12:48:51,Mirai,url,http://77.239.124.117:48180/spider.mips,#genddos #MIPS #Spider,https://threatfox.abuse.ch/ioc/2063350/
-2026-12-01 12:48:51,Mirai,url,http://77.239.124.117:48180/spider.mipsel,#genddos #mipsel #Spider,https://threatfox.abuse.ch/ioc/2063351/
-2026-12-01 12:48:51,Mirai,url,http://77.239.124.117:48180/spider.powerpc,#genddos #powerpc #Spider,https://threatfox.abuse.ch/ioc/2063352/
-2026-12-01 12:48:50,Mirai,url,http://77.239.124.117:48180/spider.x86,#genddos #Spider #x86,https://threatfox.abuse.ch/ioc/2063353/
-2026-12-01 12:48:50,Mirai,url,http://77.239.124.117:48180/spider.x86_64,#genddos #Spider #x86_64,https://threatfox.abuse.ch/ioc/2063354/
+2026-12-02 10:22:53,VShell,url,http://163.7.0.131:8084/?h=163.7.0.131&p=8084&t=tcp&a=w64&stage=true,#Indonesia #pe #Vshell,https://threatfox.abuse.ch/ioc/2065602/
+2026-12-02 06:42:42,Unknown Stealer,url,http://165.232.60.112:1975/chromelevator.exe,#exe #x86-64 #ZuqraStealer,https://bazaar.abuse.ch/sample/40891bef55f8df8cffa1ff798f8e74c52a7e2583d7a7fabeb60358b96d891c96/
+2026-12-02 13:31:50,ContagiousDrop,url,http://167.114.215.76:1224/api/checkStatus,#ContagiousInterview #vscode #vscode-tasks-folderOpen,https://www.threatlocker.com/blog/malicious-vs-code-tasks-json-abuse-enables-multi-stage-infostealer-deployment
+2026-12-02 06:42:55,Mirai,url,http://172.104.251.76/atomic.aarch64,#aarch64 #elf #Mirai,https://bazaar.abuse.ch/sample/b982ad77e9ed0ee81948334e473cbfad50e0f4f7d0ecc134caacb06f13eca8e8/
+2026-12-02 06:42:53,Mirai,url,http://172.104.251.76/atomic.arm5,#ARM #elf #Mirai,https://bazaar.abuse.ch/sample/31d2b3b8c4ea6f03d04c82e9b070d8c45d3ebea94b831e62c2b924d23032ef12/
+2026-12-02 06:42:54,Mirai,url,http://172.104.251.76/atomic.arm7,#ARM #elf #Mirai,https://bazaar.abuse.ch/sample/808a7fcc75672986444c31b6d4fedf6faaba6ba01bf4c923befbfd572c165634/
+2026-12-02 06:42:52,Mirai,url,http://172.104.251.76/atomic.mips,#elf #MIPS #Mirai,https://bazaar.abuse.ch/sample/1ec7ee1f31137955e2caf68ebcc97228fbdf7f5cc67d06825efba167dad8a58a/
+2026-12-02 12:56:12,BTMOB RAT,url,http://173.234.14.172/yaarsa/private/yarsap_80541.php,#Android #BTMOB #PrivaraUnmask #RAT,https://tajapps.com/research/btmob.html
+2026-12-02 06:44:19,Rhadamanthys,url,http://176.46.152.62:5858/1319b3326c0848af967bbe7a51cf8c9a_crypted_build.exe,#exe #ps1 #Rhadamanthys #stealer,https://bazaar.abuse.ch/sample/a793c1a77afeb7d85ee525d6333339e40e2fec841a9d79d87d02524cf9034909/
+2026-12-02 06:44:21,Rhadamanthys,url,http://176.46.152.62:5858/dadaasads_new.ps1,#exe #ps1 #Rhadamanthys #stealer,https://bazaar.abuse.ch/sample/a793c1a77afeb7d85ee525d6333339e40e2fec841a9d79d87d02524cf9034909/
+2026-12-02 10:23:05,SNOWLIGHT,url,http://18.139.222.223:443/?h=18.139.222.223&p=443&t=tcp&a=l64&stage=true,#elf #SNOWLIGHT,https://threatfox.abuse.ch/ioc/2065580/
+2026-12-02 10:23:03,VShell,url,http://18.139.222.223:443/?h=18.139.222.223&p=443&t=tcp&a=w32&stage=true,#pe #Vshell,https://threatfox.abuse.ch/ioc/2065584/
+2026-12-02 10:23:05,VShell,url,http://18.139.222.223:443/?h=18.139.222.223&p=443&t=tcp&a=w64&stage=true,#pe #Vshell,https://threatfox.abuse.ch/ioc/2065581/
+2026-12-02 10:23:05,SNOWLIGHT,url,http://18.139.222.223:443/?h=18.139.222.223&p=443&t=ws&a=l32&stage=true,#elf #SNOWLIGHT,https://threatfox.abuse.ch/ioc/2065579/
+2026-12-02 10:23:04,VShell,url,http://18.139.222.223:443/?h=18.139.222.223&p=443&t=ws&a=w32&stage=true,#pe #Vshell,https://threatfox.abuse.ch/ioc/2065583/
+2026-12-02 10:23:04,VShell,url,http://18.139.222.223:443/?h=18.139.222.223&p=443&t=ws&a=w64&stage=true,#pe #Vshell,https://threatfox.abuse.ch/ioc/2065582/
+2026-12-02 06:20:57,Mirai,url,http://182.119.66.89:33045/i,#elf #IoT,https://honeylabs.net/lookup/182.119.66.89
+2026-12-02 10:23:06,VShell,url,http://182.16.98.87:8081/?h=182.16.98.87&p=8081&t=ws&a=a32&stage=true,#elf #Hong Kong #Vshell,https://threatfox.abuse.ch/ioc/2065571/
+2026-12-02 12:56:10,Mozi,url,http://183.7.151.184:51955/Mozi.a,#botnet #http #IoT #linux #Mozi,https://threatfox.abuse.ch/ioc/2065685/
+2026-12-02 08:57:35,Stealc,url,http://185.7.214.176,,https://threatfox.abuse.ch/ioc/2065511/
+2026-12-02 06:43:11,AMOS,url,http://192.162.199.249/1j3jpnm5ra15zcj9,#Amos #Mach-O #macOS #miolab,https://bazaar.abuse.ch/sample/cd142734aefad0454e09a4923000fa92c8ef34369067033e95079a2c1e1740c9/
+2026-12-02 06:43:09,AMOS,url,http://192.162.199.249/awb30oi7mjqvo527,#Amos #Mach-O #macOS #miolab,https://bazaar.abuse.ch/sample/ee1c08c0e50d2216081766985e53937cae96783ffd12b40e69a80806d21b9f6b/
+2026-12-02 06:43:16,AMOS,url,http://192.162.199.249/d1dxajouzpz3eomc,#Amos #Mach-O #macOS #miolab,https://bazaar.abuse.ch/sample/6cbcd5c5b3c1bdef8d23f019fce29221ffc0f6ea32c79e2d1a1b57f40571bca5/
+2026-12-02 06:43:03,AMOS,url,http://192.162.199.249/dwjuojdy0agrowq6,#Amos #Mach-O #macOS #miolab,https://bazaar.abuse.ch/sample/2c8d344d44ea99bcf32b4b1a4335be2bc549fdea5040571c26a9ae90168b9b6d/
+2026-12-02 06:43:15,AMOS,url,http://192.162.199.249/e0stmozypv2fv7xs,#Amos #Mach-O #macOS #miolab,https://bazaar.abuse.ch/sample/c69dfd8e46ebea022ac512d9596fe5b1345bcd631815f0e759ea2e941d80df93/
+2026-12-02 06:43:12,AMOS,url,http://192.162.199.249/gfirnuju57umlktk,#Amos #Mach-O #macOS #miolab,https://bazaar.abuse.ch/sample/35e6ce79109d7be39381affdc132ca3d5ee84a486d314d3cd5cd0cb06b33cccd/
+2026-12-02 06:43:07,AMOS,url,http://192.162.199.249/ijuvs9nylphftchu,#Amos #Mach-O #macOS #miolab,https://bazaar.abuse.ch/sample/734ecef35b23df96be5d21fb076e453bd2d3e1a31da62bfa3c74213da4da28ca/
+2026-12-02 06:43:13,AMOS,url,http://192.162.199.249/npdobmmptp4f1a27,#Amos #Mach-O #macOS #miolab,https://bazaar.abuse.ch/sample/eb858336090d83a97d9b9b9aa024b16b949c88487f839215031afedac063694c/
+2026-12-02 06:43:08,AMOS,url,http://192.162.199.249/p149p25ooz990yjg,#Amos #Mach-O #macOS #miolab,https://bazaar.abuse.ch/sample/78417845fbb169fbf77acd75b82412ddd8e4978bf844f460a50b70b1cc979773/
+2026-12-02 06:43:01,AMOS,url,http://192.162.199.249/pt9r45821agpefrp,#Amos #Mach-O #macOS #miolab,https://bazaar.abuse.ch/sample/24920ac8165a30fbff61cb0ce77bb50aa7bc389305d381c4485b9d75bc1ad594/
+2026-12-02 06:43:04,AMOS,url,http://192.162.199.249/puzxu93mqryua0y5,#Amos #Mach-O #macOS #miolab,https://bazaar.abuse.ch/sample/e590585751712cbcc1dbb7d45a7a04fb1ce8d355671e48337846770f5e74de59/
+2026-12-02 06:43:05,AMOS,url,http://192.162.199.249/tbk9qri4221jpkk2,#Amos #Mach-O #macOS #miolab,https://bazaar.abuse.ch/sample/32f78594c2647439e016e5e744df36d2033bd232a2cded7cd47d5a4b43b2f68a/
+2026-12-02 12:18:48,Mozi,url,http://192.176.50.190:59653/bin.sh,#elf #IoT,https://honeylabs.net/lookup/192.176.50.190
+2026-12-02 12:18:47,Mozi,url,http://192.176.50.190:59653/i,#elf #IoT,https://honeylabs.net/lookup/192.176.50.190
+2026-12-02 06:44:03,Remcos,url,http://192.236.217.82/27/secured_stub.ps1,#ps1 #RAT #RemcosRAT #RunPE,https://bazaar.abuse.ch/sample/d7f56f959bd6f01a2f791ecf18def7f5465d80d0c1cb69638b58c477c317fbcc/
+2026-12-02 06:44:04,Remcos,url,http://192.236.217.82/98/secured_stub.ps1,#ps1 #RAT #RemcosRAT #RunPE,https://bazaar.abuse.ch/sample/d7f56f959bd6f01a2f791ecf18def7f5465d80d0c1cb69638b58c477c317fbcc/
+2026-12-02 08:57:31,Stealc,url,http://193.178.158.17,,https://threatfox.abuse.ch/ioc/2065518/
+2026-12-02 08:57:37,Stealc,url,http://193.178.159.68,,https://threatfox.abuse.ch/ioc/2065508/
+2026-12-02 08:57:31,Stealc,url,http://195.242.119.35,,https://threatfox.abuse.ch/ioc/2065517/
+2026-12-02 08:57:38,Stealc,url,http://195.3.222.3,,https://threatfox.abuse.ch/ioc/2065506/
+2026-12-02 08:57:33,Stealc,url,http://2.27.160.89,,https://threatfox.abuse.ch/ioc/2065515/
+2026-12-02 06:21:02,Mirai,url,http://200.81.161.26:49974/i,#elf #IoT,https://honeylabs.net/lookup/200.81.161.26
+2026-12-02 06:44:42,Remcos,url,http://204.44.93.69/httpswww.mckinsey.comcapabilitiesstrategy-and-corporate-financeour-insightsfive-forces-reshaping-the-global-economy-mckinsey-global-survey-r,#PayloadDelivery #RAT #remcos #RemcosRAT #xls,https://bazaar.abuse.ch/sample/ec4edbe413beee91c615dc486847eed97b7dacb38f9aced561bece5540ac0dac/
+2026-12-02 06:44:05,Remcos,url,http://204.44.93.71/23/secured_stub.ps1,#ps1 #RAT #RemcosRAT #RunPE,https://bazaar.abuse.ch/sample/6578dd02c8bf21517e5686a084b75d5dbe0566cc9df2dd12aa1c9ecb9197446e/
+2026-12-02 06:44:37,Remcos,url,http://204.44.93.81/httpswww.mckinsey.comcapabilitiesstrategy-and-corporate-financeour-insightsfive-forces-reshaping-the-global-economy-mckinsey-global-survey-r,#PayloadDelivery #RAT #remcos #RemcosRAT #xls,https://bazaar.abuse.ch/sample/4770e06ab868f9323a5d88d4c946039c74506620997b91195f3d916d0a872b05/
+2026-12-02 06:42:44,AsyncRAT,url,http://216.108.234.74/gaylocheo.exe,#asyncrat #exe #x86,https://bazaar.abuse.ch/sample/2120cd6aae081063d7f2f3709feaaf9cfc594fb50d3c2cebd431f0b4a03212c4/
+2026-12-02 06:42:45,AsyncRAT,url,http://216.108.234.74/mips.exe,#asyncrat #exe #RAT #x86,https://bazaar.abuse.ch/sample/f8f1fcf6f77e82747fb7b2ff59c0fd47e92dd9294f52ede82dd776001b4ccaf1/
+2026-12-02 06:44:15,AsyncRAT,url,http://216.108.234.74/ps1,#asyncrat #dotNET #exe #RAT,https://bazaar.abuse.ch/sample/a0b5d7303653d5faa11bd8a59a269429c3213a03e696322c87dd27af260cfffd/
+2026-12-02 06:44:17,AsyncRAT,url,http://216.108.234.74/ps2,#asyncrat #dotNET #exe #RAT,https://bazaar.abuse.ch/sample/ba81ccb42521059f6e76efb296f71e5c6ce76a7bcd5dca4bffabdc80cb6a1a11/
+2026-12-02 06:44:18,AsyncRAT,url,http://216.108.234.74/ps3,#asyncrat #dotNET #exe #RAT,https://bazaar.abuse.ch/sample/aaf507608bebae4ff5c736e194bea67b72235347eb4bdbae3eda0861cfd6e060/
+2026-12-02 06:42:46,AsyncRAT,url,http://216.108.234.74/siquan.exe,#asyncrat #exe #x86,https://bazaar.abuse.ch/sample/817cccc82f116d1050197c8c89e208badeb26fae112e96894061f3b7b6017524/
+2026-12-02 06:42:48,Quasar RAT,url,http://216.108.234.74/tuongvi.exe,#exe #QuasarRAT #x86,https://bazaar.abuse.ch/sample/ebcf67129f78ec5d6bae22311bbebdaf83a82b70d3bf85d1788e8405d1074474/
+2026-12-02 08:57:31,Stealc,url,http://217.69.174.99,,https://threatfox.abuse.ch/ioc/2065516/
+2026-12-02 06:21:02,Mozi,url,http://219.155.232.124:33050/i,#elf #IoT,https://honeylabs.net/lookup/219.155.232.124
+2026-12-02 12:18:47,Mirai,url,http://220.245.186.23:35403/i,#elf #IoT,https://honeylabs.net/lookup/220.245.186.23
+2026-12-02 06:20:58,Mozi,url,http://221.15.20.107:41515/i,#elf #IoT,https://honeylabs.net/lookup/221.15.20.107
+2026-12-02 12:18:48,Mozi,url,http://223.123.34.166:34209/Mozi.m,#elf #IoT #Mozi,https://honeylabs.net/lookup/223.123.34.166
+2026-12-02 12:18:47,Mirai,url,http://27.203.114.100:33857/i,#elf #IoT,https://honeylabs.net/lookup/27.203.114.100
+2026-12-02 06:21:01,Mozi,url,http://42.224.172.163:58817/bin.sh,#elf #IoT,https://honeylabs.net/lookup/42.224.172.163
+2026-12-02 06:20:58,Mozi,url,http://42.224.172.163:58817/i,#elf #IoT,https://honeylabs.net/lookup/42.224.172.163
+2026-12-02 10:22:51,VShell,url,http://43.138.224.194:9999/?h=43.138.224.194&p=9999&t=tcp&a=w64&stage=true,#China #pe #Vshell,https://threatfox.abuse.ch/ioc/2065607/
+2026-12-02 08:57:34,Stealc,url,http://44.213.229.18,,https://threatfox.abuse.ch/ioc/2065513/
+2026-12-02 08:57:37,Stealc,url,http://45.151.100.187,,https://threatfox.abuse.ch/ioc/2065507/
+2026-12-02 10:22:57,VShell,url,http://47.103.75.235:443/?h=47.103.75.235&p=443&t=tcp&a=w32&stage=true,#China #pe #Vshell,https://threatfox.abuse.ch/ioc/2065595/
+2026-12-02 10:22:57,VShell,url,http://47.103.75.235:443/?h=47.103.75.235&p=443&t=tcp&a=w64&stage=true,#China #pe #Vshell,https://threatfox.abuse.ch/ioc/2065594/
+2026-12-02 10:22:56,VShell,url,http://47.103.75.235:443/?h=47.103.75.235&p=443&t=ws&a=w32&stage=true,#China #pe #Vshell,https://threatfox.abuse.ch/ioc/2065596/
+2026-12-02 10:22:55,VShell,url,http://47.103.75.235:443/?h=47.103.75.235&p=443&t=ws&a=w64&stage=true,#China #pe #Vshell,https://threatfox.abuse.ch/ioc/2065598/
+2026-12-02 13:31:50,ContagiousDrop,url,http://51.178.11.189:1224/api/checkStatus,#ContagiousInterview #vscode #vscode-tasks-folderOpen,https://www.threatlocker.com/blog/malicious-vs-code-tasks-json-abuse-enables-multi-stage-infostealer-deployment
 2026-12-02 00:19:12,Mozi,url,http://77.53.231.107:60942/i,#elf #IoT,https://honeylabs.net/lookup/77.53.231.107
 2026-12-01 18:19:54,Mirai,url,http://78.25.126.68:32799/i,#elf #IoT,https://honeylabs.net/lookup/78.25.126.68
-2026-12-01 09:37:22,Stadia,url,http://85.137.252.254/,,https://threatfox.abuse.ch/ioc/2063176/
-2026-12-01 09:37:21,Stadia,url,http://85.137.253.144/,,https://threatfox.abuse.ch/ioc/2063177/
+2026-12-02 10:22:58,VShell,url,http://8.135.46.127:443/?h=8.135.46.127&p=443&t=tcp&a=w32&stage=true,#China #pe #Vshell,https://threatfox.abuse.ch/ioc/2065593/
+2026-12-02 10:22:56,VShell,url,http://8.135.46.127:443/?h=8.135.46.127&p=443&t=ws&a=w32&stage=true,#China #pe #Vshell,https://threatfox.abuse.ch/ioc/2065597/
+2026-12-02 10:23:00,VShell,url,http://8.135.46.127:443/?h=8.135.46.127&p=443&t=ws&a=w64&stage=true,#China #pe #Vshell,https://threatfox.abuse.ch/ioc/2065591/
+2026-12-02 10:23:00,VShell,url,http://8.210.131.228:443/?h=8.210.131.228&p=443&t=tcp&a=w64&stage=true,#Hong Kong #pe #Vshell,https://threatfox.abuse.ch/ioc/2065592/
+2026-12-02 10:23:06,SNOWLIGHT,url,http://8.219.154.237:44321/?h=8.219.154.237&p=44321&t=tcp&a=l32&stage=true,#elf #Singapore #SNOWLIGHT,https://threatfox.abuse.ch/ioc/2065578/
+2026-12-02 12:56:11,Unknown malware,url,http://84.200.87.103:5001/prepare,#Android #Dropper #KIO-001 #PrivaraUnmask,https://tajapps.com/research/kio001.html
+2026-12-02 08:57:37,Stealc,url,http://84.200.91.53,,https://threatfox.abuse.ch/ioc/2065509/
+2026-12-02 08:57:36,Stealc,url,http://85.193.69.192,,https://threatfox.abuse.ch/ioc/2065510/
 2026-12-01 18:55:48,Phorpiex,url,http://85.239.147.42/koros,#Download #phorpiex,https://threatfox.abuse.ch/ioc/2064297/
-2026-12-01 09:37:23,Stadia,url,http://91.92.43.45/,,https://threatfox.abuse.ch/ioc/2063173/
-2026-12-01 09:37:23,Stadia,url,http://93.152.213.215/,,https://threatfox.abuse.ch/ioc/2063174/
-2026-12-01 12:00:06,DCRat,url,http://cg066893.tw1.ru/L1nc0In.php,#dcrat #RAT,https://threatfox.abuse.ch/ioc/2063259/
-2026-12-01 13:40:07,Lumma Stealer,url,http://mrcrubsaf.fun/api,#LummaStealer,https://threatfox.abuse.ch/ioc/2063381/
-2026-12-01 02:12:40,WARDENStealer,url,https://22astarothnexus.website/,,https://threatfox.abuse.ch/ioc/2062564/
-2026-12-01 02:22:42,WARDENStealer,url,https://22ereshkigalsystems.website/,,https://threatfox.abuse.ch/ioc/2062586/
-2026-12-01 06:06:41,Vidar,url,https://62.238.107.2,#Vidar,https://threatfox.abuse.ch/ioc/2062881/
+2026-12-02 06:44:07,Remcos,url,http://87.106.45.44/33/cbilscore.vbe,#RAT #RemcosRAT #RunPE #vbe,https://bazaar.abuse.ch/sample/720516828ad7273612646a3ef1635883b368c87317d84c2c40694b491750bb3a/
+2026-12-02 06:44:08,Remcos,url,http://87.106.45.44/37/verygoodthings.vbE,#RAT #RemcosRAT #RunPE #vbe,https://bazaar.abuse.ch/sample/720516828ad7273612646a3ef1635883b368c87317d84c2c40694b491750bb3a/
+2026-12-02 06:44:14,XWorm,url,http://91.124.130.216/v3/fmmebkd.txt,#dotNET #RAT #XWorm,https://bazaar.abuse.ch/sample/1a85d5d5d208e9d42d1bfac758a19c3846d72b70f370aba3b493f28a685dd6dd/
+2026-12-02 08:57:34,Stealc,url,http://91.202.233.55,,https://threatfox.abuse.ch/ioc/2065514/
+2026-12-02 08:57:38,Stealc,url,http://91.210.146.45,,https://threatfox.abuse.ch/ioc/2065505/
+2026-12-02 06:44:00,Unknown Stealer,url,http://copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a4920&v=dn3ho4kheq40,#exe #Hvnc #stealer #x86-64,https://bazaar.abuse.ch/sample/fbe2380741fb39db648fa3254702c3ade2bfb722fdd34fddebdb3c680e2a5270/
+2026-12-02 06:45:23,Bashlite,url,http://genddos.st:48180/spider.i586,#Bashlite #elf #linux,https://bazaar.abuse.ch/sample/1e5f6eabef7025a23e46215b357fcd21cb0020f7853d2dfe85da867f68861f8a/
+2026-12-02 06:44:29,Quasar RAT,url,http://vip.niupilao.vip/manifest.json,#c2 #QuasarRAT #RAT,https://bazaar.abuse.ch/sample/bb0abcb462379d5f89cbdad87573bd609bf90603c5de8fde6a548189aa8f77c5/
+2026-12-02 06:44:23,Quasar RAT,url,http://vip.niupilao.vip/payload-tls.bin,#Loader #QuasarRAT #RAT,https://bazaar.abuse.ch/sample/bb0abcb462379d5f89cbdad87573bd609bf90603c5de8fde6a548189aa8f77c5/
+2026-12-02 06:32:32,WARDENStealer,url,https://0112yodprokl.com/,,https://threatfox.abuse.ch/ioc/2065096/
+2026-12-02 06:44:49,Unknown Stealer,url,https://148.135.10.46/pay-slip.pdf,#Loader #PayloadDelivery #stealer #vbs,https://bazaar.abuse.ch/sample/e2735a4fdde177d89051f2dcecdbb1e0d1375393b411c5d147581a36e6cbe59b/
+2026-12-02 06:44:47,Unknown Stealer,url,https://148.135.10.46/payment_sli,#Loader #PayloadDelivery #stealer #vbs,https://bazaar.abuse.ch/sample/9500491c92d47fe2cd099f86afc4082916e4fd59c4f2054aa95cfc6d8bcb4b2a/
+2026-12-02 07:17:52,WARDENStealer,url,https://22abraxasnetwork.website/,,https://threatfox.abuse.ch/ioc/2065271/
+2026-12-02 10:22:50,Unknown malware,url,https://26.dirtyshield-posting-airbeacon.space/,#Android #Hvnc #N7X #PrivaraUnmask #RAT #Uzbekistan #Websocket #WWVPN,https://tajapps.com/research/n7x.html#sample-8b5d8e92
 2026-12-01 17:20:42,Unknown RAT,url,https://8.210.69.51/dl/b2_py39_agent.7z,#desktopok #payload #python #q-dir #vmbasetool,https://cybersecuritynews.com/hackers-turn-trusted-windows-software/
 2026-12-01 17:20:43,Unknown RAT,url,https://8.210.69.51/dl/dsv2_py39_agent.7z,#desktopok #payload #python #q-dir #vmbasetool,https://cybersecuritynews.com/hackers-turn-trusted-windows-software/
-2026-12-01 01:42:31,WARDENStealer,url,https://abosdro-minimum.info/,,https://threatfox.abuse.ch/ioc/2062540/
-2026-12-01 23:40:38,Unknown malware,url,https://api.purplepink.app/ping-response,#Android #Dropper #e-Challan #India #mParivahan,https://tajapps.com/research/mparivahan.html#sample-5b21c5dd
-2026-12-01 03:30:51,Unknown malware,url,https://apragroindustries.com/,#ClickFix,https://clickfix.carsonww.com/domains/apragroindustries.com
+2026-12-02 06:44:09,XWorm,url,https://adcentral.com.mx/beneficios/MSI_MPG_with_markers.jpg,#dll #dotNET #StegoLoader #XWorm,https://bazaar.abuse.ch/sample/b408e6c335033727f31a62c0a272bded5917ab7a329ef5779ef0b90871d5ea4a/
+2026-12-02 11:16:23,WARDENStealer,url,https://almeronix.website/,,https://threatfox.abuse.ch/ioc/2065649/
+2026-12-02 06:43:20,AMOS,url,https://amberstem7.com/api/metrics/run?event=pasted,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/9e47280cb9210ded9d6ad3cb884b0d44d77020eb1e21d38a7f00851f3540d104/
+2026-12-02 06:43:20,AMOS,url,https://amberstem7.com/api/metrics/run?event=stager,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/9e47280cb9210ded9d6ad3cb884b0d44d77020eb1e21d38a7f00851f3540d104/
+2026-12-02 05:55:49,Unknown malware,url,https://api.purplepink.app/ping-response,#Android #Dropper #e-Challan #India #mParivahan #PrivaraUnmask,https://tajapps.com/research/mparivahan.html#sample-5b21c5dd
+2026-12-02 12:58:23,WARDENStealer,url,https://aureliasystems.website/,,https://threatfox.abuse.ch/ioc/2065757/
 2026-12-01 15:35:57,WARDENStealer,url,https://azunemirato.website/,,https://threatfox.abuse.ch/ioc/2063635/
-2026-12-01 07:06:33,WARDENStealer,url,https://badabumchik.work/,,https://threatfox.abuse.ch/ioc/2063056/
+2026-12-02 06:43:17,AMOS,url,https://balladquartz.com/f/rjcf4ggdrb1wp5syzplnda/5r7r2qc0,#Amos #ClickFix #Foxveil #Mach-O #macOS,https://bazaar.abuse.ch/sample/e4e6acd61165dbda4a12362a526cbc3f442646d2068feeacb6ae9dd056c9e7b5/
+2026-12-02 06:43:24,AMOS,url,https://base-render.com/api/metrics/run?event=pasted,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/adbf4c3878e87b93ec76fb166e51dee95c8065724e448ae738b6bfa8cd7f87c8/
+2026-12-02 06:43:24,AMOS,url,https://base-render.com/api/metrics/run?event=stager,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/adbf4c3878e87b93ec76fb166e51dee95c8065724e448ae738b6bfa8cd7f87c8/
 2026-12-01 15:35:57,WARDENStealer,url,https://bezuramonti.website/,,https://threatfox.abuse.ch/ioc/2063634/
-2026-12-01 01:30:52,Unknown malware,url,https://calculateur-franchise.fr/,#ClickFix,https://clickfix.carsonww.com/domains/calculateur-franchise.fr
-2026-12-01 02:22:40,WARDENStealer,url,https://collectionsluk.vip/,,https://threatfox.abuse.ch/ioc/2062585/
-2026-12-01 01:47:33,WARDENStealer,url,https://dajksdjkasdj.rest/,,https://threatfox.abuse.ch/ioc/2062544/
-2026-12-01 05:30:51,Unknown malware,url,https://deadbeatcustomerfiles.com/,#ClickFix,https://clickfix.carsonww.com/domains/deadbeatcustomerfiles.com
-2026-12-01 03:30:51,Unknown malware,url,https://delawarebookrecovery.com/,#ClickFix,https://clickfix.carsonww.com/domains/delawarebookrecovery.com
-2026-12-01 07:06:32,WARDENStealer,url,https://dfghdfhg.com/,,https://threatfox.abuse.ch/ioc/2063052/
-2026-12-01 07:06:32,WARDENStealer,url,https://dimon1x2.mom/,,https://threatfox.abuse.ch/ioc/2063054/
-2026-12-01 03:30:51,Unknown malware,url,https://ecosur.info/,#ClickFix,https://clickfix.carsonww.com/domains/ecosur.info
-2026-12-01 02:12:39,WARDENStealer,url,https://emraldtop.org/,,https://threatfox.abuse.ch/ioc/2062559/
-2026-12-01 07:42:30,Unknown Stealer,url,https://eo4axhw0dcqskv6.m.pipedream.net/,#fabric #jar #minecraft #pipedream #session-stealer,https://urlhaus.abuse.ch/url/4069702/
-2026-12-01 01:47:33,WARDENStealer,url,https://fdsgere5ysdffsda.art/,,https://threatfox.abuse.ch/ioc/2062543/
-2026-12-01 03:30:51,Unknown malware,url,https://fhcarpentryfl.com/,#ClickFix,https://clickfix.carsonww.com/domains/fhcarpentryfl.com
-2026-12-01 01:47:33,WARDENStealer,url,https://giryamat.rest/,,https://threatfox.abuse.ch/ioc/2062545/
-2026-12-01 07:42:25,Unknown Stealer,url,https://gta6pcedition.com/GTA6.jar,#Clipper #runelure #stealer,https://www.virustotal.com/gui/collection/2b62b0a72b1fb7c609bca0950cf92328030bbd9899036d2ede360f6c1f9ed13c/iocs
-2026-12-01 07:42:24,Unknown malware,url,https://gta6pcedition.com/abe.exe,#ChromElevator #exe #upx,https://www.virustotal.com/gui/collection/2b62b0a72b1fb7c609bca0950cf92328030bbd9899036d2ede360f6c1f9ed13c/iocs
-2026-12-01 07:06:32,WARDENStealer,url,https://hermes-live.com/,,https://threatfox.abuse.ch/ioc/2063053/
-2026-12-01 22:38:36,FAKEUPDATES,url,https://hgtrdssw.top/f88.svg,#DGA #fakeupdates #powershell,https://threatfox.abuse.ch/ioc/2064602/
-2026-12-01 03:30:51,Unknown malware,url,https://in.vl88.me/,#ClickFix,https://clickfix.carsonww.com/domains/in.vl88.me
-2026-12-01 07:11:32,WARDENStealer,url,https://jorik-hoster.com/,,https://threatfox.abuse.ch/ioc/2063057/
-2026-12-01 07:42:38,CASTLELOADER,url,https://kmeslo.com/KsxmmKiN5N0j/desktop-wallet,#contents-unidentified #fake-wallet-app,https://threatfox.abuse.ch/ioc/2062604/
-2026-12-01 07:42:46,CASTLELOADER,url,https://kmeslo.com/KsxmmKiN5N0j/sqr-viewertr1,#edgewebview2-persistence #node-js-loader,https://threatfox.abuse.ch/ioc/2062596/
-2026-12-01 02:22:40,WARDENStealer,url,https://limefrescopu.cc/,,https://threatfox.abuse.ch/ioc/2062584/
+2026-12-02 06:43:25,AMOS,url,https://bridgecedar10.com/api/metrics/run?event=pasted,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/adbf4c3878e87b93ec76fb166e51dee95c8065724e448ae738b6bfa8cd7f87c8/
+2026-12-02 06:43:25,AMOS,url,https://bridgecedar10.com/api/metrics/run?event=stager,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/adbf4c3878e87b93ec76fb166e51dee95c8065724e448ae738b6bfa8cd7f87c8/
+2026-12-02 11:00:58,Unknown malware,url,https://c2.007770.com/,#ClickFix,https://clickfix.carsonww.com/domains/c2.007770.com
+2026-12-02 13:31:52,Unknown malware,url,https://client4.c-firebase-google.co:6970/urscsfzsvwgqbgkmwypzwgcbjtibumggqg?deviceid=53dacdb7ea04e086&subdomain=client4,#Android #herodotus #PrivaraUnmask,https://tajapps.com/research/herodotus.html
+2026-12-02 04:00:25,WARDENStealer,url,https://cybervantorium.website/,,https://threatfox.abuse.ch/ioc/2064907/
+2026-12-02 04:00:26,WARDENStealer,url,https://dhjkfhjkdfg-host.com/,,https://threatfox.abuse.ch/ioc/2064908/
+2026-12-02 06:42:41,Unknown Stealer,url,https://dhl-paketstatus.de/api/p/,#c2 #exe #GoStealer,https://bazaar.abuse.ch/sample/9c163f2fc2fdaa4b53ea74455a29ccd49dae42336317455d149675ead0326d5a/
+2026-12-02 06:45:22,Unknown Stealer,url,https://dhl-paketstatus.de/api/p/09788242efe64dee,#c2 #Chrome-ABE #golang #Steal80 #stealer,https://bazaar.abuse.ch/sample/9c163f2fc2fdaa4b53ea74455a29ccd49dae42336317455d149675ead0326d5a/
+2026-12-02 06:42:40,Unknown Stealer,url,https://dhl-paketstatus.de/api/u/,#c2 #exe #GoStealer,https://bazaar.abuse.ch/sample/9c163f2fc2fdaa4b53ea74455a29ccd49dae42336317455d149675ead0326d5a/
+2026-12-02 06:45:22,Unknown Stealer,url,https://dhl-paketstatus.de/api/u/09788242efe64dee,#c2 #Chrome-ABE #golang #Steal80 #stealer,https://bazaar.abuse.ch/sample/9c163f2fc2fdaa4b53ea74455a29ccd49dae42336317455d149675ead0326d5a/
+2026-12-02 06:42:37,Unknown Stealer,url,https://dhl-paketstatus.de/e/09788242efe64dee,#exe #GoStealer #x86-64,https://bazaar.abuse.ch/sample/9c163f2fc2fdaa4b53ea74455a29ccd49dae42336317455d149675ead0326d5a/
+2026-12-02 07:17:51,WARDENStealer,url,https://edcham.homes/,,https://threatfox.abuse.ch/ioc/2065270/
+2026-12-02 06:43:49,Unknown Stealer,url,https://files.kaiten.ru/cfb9e7bf-99fd-429c-bc1f-ad1451e1fad1.apk?name=h.apk&referrer=appmetrica_tracking_id%3D245849054955719847%26ym_tracking_id%3D9920991344663442884,#accessibility #apk #BadPack #banker #SMS-stealer,https://bazaar.abuse.ch/sample/5c875925204c794222e17780adb0ee76f81456435066badfb72826ec85e63745/
+2026-12-02 06:43:23,AMOS,url,https://flint18.com/api/metrics/run?event=pasted,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/adbf4c3878e87b93ec76fb166e51dee95c8065724e448ae738b6bfa8cd7f87c8/
+2026-12-02 06:43:23,AMOS,url,https://flint18.com/api/metrics/run?event=stager,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/adbf4c3878e87b93ec76fb166e51dee95c8065724e448ae738b6bfa8cd7f87c8/
+2026-12-02 06:43:42,Unknown Stealer,url,https://github.com/memerhekjej/apk2/releases/download/apk/Mparivahan.apk,#BadPack #banker #Dropper #eChallan #mParivahan,https://bazaar.abuse.ch/sample/fc6a4291a3a85443cc1d1187b8a9b690666ebafd44299023ca72f25cfcf30e51/
+2026-12-02 06:43:41,Unknown Stealer,url,https://github.com/parkerhereji/apk/releases/download/apk/Mparivahan.apk,#BadPack #banker #Dropper #eChallan #mParivahan,https://bazaar.abuse.ch/sample/ab947bce0c46cbcd384c43993a3486bc3944c5800fefe4f95d6d117e10ac341f/
+2026-12-02 06:43:43,BTMOB RAT,url,https://github.com/tvcine-boxx/cinemtvbr/releases/download/V1/CineTv.17.apk,#BadPack #banker #BTMOB #Dropper #RAT,https://bazaar.abuse.ch/sample/658892301a5cb7735f964d6d277fd02c454a6053d5aa363d828965a8285ab097/
+2026-12-02 06:43:45,BTMOB RAT,url,https://github.com/tvcine-boxx/cinemtvbr/releases/download/V1/CineTv.18.apk,#BadPack #banker #BTMOB #Dropper #RAT,https://bazaar.abuse.ch/sample/c8fa7301c5c440340f29041f3083b02c6a02a9585356d57505720eb8f9069a8e/
+2026-12-02 06:43:46,BTMOB RAT,url,https://github.com/tvcine-boxx/cinemtvbr/releases/download/V1/CineTv.23.apk,#BadPack #banker #BTMOB #Dropper #RAT,https://bazaar.abuse.ch/sample/acab58e34b52853ccda69c905a9c8509f9bf8bf73540e3851abd304314ccc99e/
+2026-12-02 06:43:47,BTMOB RAT,url,https://github.com/tvcine-boxx/cinemtvbr/releases/download/V1/CineTv.24.apk,#BadPack #banker #BTMOB #Dropper #RAT,https://bazaar.abuse.ch/sample/93bef013bd47f5c73e8d0a8a0dda731b88c1210c9d95802ac22ca88bb464730e/
+2026-12-02 05:55:53,FAKEUPDATES,url,https://hgtrdssw.top/f88.svg,#DGA #fakeupdates #powershell,https://threatfox.abuse.ch/ioc/2064602/
+2026-12-02 13:31:55,TangleBot,url,https://icq.im/AoLH58xYS0_leBOpXFI,#Android #ICQ #PrivaraUnmask #TangleBot,https://tajapps.com/research/tanglebot.html
+2026-12-02 04:00:27,WARDENStealer,url,https://jsiuer.com/,,https://threatfox.abuse.ch/ioc/2064910/
+2026-12-02 06:42:49,Unknown Stealer,url,https://kishuu.pages.dev/SystemUpdate.apk,#AndroidSpyRAT #apk #dalvik,https://bazaar.abuse.ch/sample/650e5681e30a32572405f148c0ac7cd351d9a11504d12c1b63b9b962a520f282/
+2026-12-02 06:44:39,Remcos,url,https://lbhmazombique.com/evo-tsk/secure_loader.ps1,#PayloadDelivery #RAT #remcos #RemcosRAT #vbe,https://bazaar.abuse.ch/sample/88254b4c10f42066c3f3e8f30f45a456e4ac2e1aad1904887a410a97ee267cd1/
+2026-12-02 06:43:27,AMOS,url,https://leap19.com/api/metrics/run?event=pasted,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/adbf4c3878e87b93ec76fb166e51dee95c8065724e448ae738b6bfa8cd7f87c8/
+2026-12-02 06:43:27,AMOS,url,https://leap19.com/api/metrics/run?event=stager,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/adbf4c3878e87b93ec76fb166e51dee95c8065724e448ae738b6bfa8cd7f87c8/
+2026-12-02 07:22:51,WARDENStealer,url,https://leviathannetwork.website/,,https://threatfox.abuse.ch/ioc/2065273/
+2026-12-02 06:27:24,WARDENStealer,url,https://lfdhwrogwegsdfwd.cc/,,https://threatfox.abuse.ch/ioc/2065085/
+2026-12-02 06:43:28,AMOS,url,https://lift50.com/api/metrics/run?event=pasted,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/e4e6acd61165dbda4a12362a526cbc3f442646d2068feeacb6ae9dd056c9e7b5/
+2026-12-02 06:43:28,AMOS,url,https://lift50.com/api/metrics/run?event=stager,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/e4e6acd61165dbda4a12362a526cbc3f442646d2068feeacb6ae9dd056c9e7b5/
+2026-12-02 04:00:26,WARDENStealer,url,https://mantislab.website/,,https://threatfox.abuse.ch/ioc/2064909/
+2026-12-02 06:43:30,AMOS,url,https://maplemesh9.com/api/metrics/run?event=pasted,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/adbf4c3878e87b93ec76fb166e51dee95c8065724e448ae738b6bfa8cd7f87c8/
+2026-12-02 06:43:30,AMOS,url,https://maplemesh9.com/api/metrics/run?event=stager,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/adbf4c3878e87b93ec76fb166e51dee95c8065724e448ae738b6bfa8cd7f87c8/
 2026-12-01 21:42:53,WARDENStealer,url,https://medusatech.website/,,https://threatfox.abuse.ch/ioc/2064545/
-2026-12-01 22:35:20,ContagiousDrop,url,https://mythical-checking.vercel.app/api/settings/linux,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064577/
-2026-12-01 22:35:20,ContagiousDrop,url,https://mythical-checking.vercel.app/api/settings/mac,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064576/
-2026-12-01 22:35:20,ContagiousDrop,url,https://mythical-checking.vercel.app/api/settings/windows,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064578/
-2026-12-01 11:30:57,Unknown malware,url,https://nepalfilmcampus.com/,#ClickFix,https://clickfix.carsonww.com/domains/nepalfilmcampus.com
-2026-12-01 02:12:39,WARDENStealer,url,https://newfkejr.org/,,https://threatfox.abuse.ch/ioc/2062558/
-2026-12-01 22:35:19,ContagiousDrop,url,https://nine-demo-nu.vercel.app/api/settings/linux,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064574/
-2026-12-01 22:35:19,ContagiousDrop,url,https://nine-demo-nu.vercel.app/api/settings/mac,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064573/
-2026-12-01 22:35:20,ContagiousDrop,url,https://nine-demo-nu.vercel.app/api/settings/windows,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064575/
-2026-12-01 09:21:48,Unknown malware,url,https://noduki.com/gate,,https://bazaar.abuse.ch/sample/b86ff67c11ba0c5c3cf2b48cbfc2d2574432c6887aba764a96fe4803db7446be/
-2026-12-01 03:30:51,Unknown malware,url,https://oaonevents.co.za/,#ClickFix,https://clickfix.carsonww.com/domains/oaonevents.co.za
+2026-12-02 05:56:00,ContagiousDrop,url,https://mythical-checking.vercel.app/api/settings/linux,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064577/
+2026-12-02 05:56:00,ContagiousDrop,url,https://mythical-checking.vercel.app/api/settings/mac,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064576/
+2026-12-02 05:56:00,ContagiousDrop,url,https://mythical-checking.vercel.app/api/settings/windows,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064578/
+2026-12-02 06:42:25,Unknown Stealer,url,https://nfc-files.pages.dev/emitter-alt.apk,#apk #HostApduService #NFC-relay #NFCGate #NGate,https://bazaar.abuse.ch/sample/cccf8efb1cddbdf308a5776ec75113621fe7692902657b5f504ebd28f4c667e4/
+2026-12-02 06:42:24,Unknown Stealer,url,https://nfc-files.pages.dev/emitter-nl.apk,#apk #HostApduService #NFC-relay #NFCGate #NGate,https://bazaar.abuse.ch/sample/a1d82d6d2c95286a7f02e2f948ab86d641b623abdf056830ede4d406304a2956/
+2026-12-02 06:42:22,Unknown Stealer,url,https://nfc-files.pages.dev/reader-nl.apk,#apk #HCE #NFC-relay #NFCGate #NGate,https://bazaar.abuse.ch/sample/896ceae8363861040adad49e17d3f20e5d4eadf1186cb052970afdabfbf6c997/
+2026-12-02 06:43:31,AMOS,url,https://nimbus-58.com/api/metrics/run?event=pasted,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/d68591d1756df2d4971909fce4e479364d9d47ab1f7b33b510ead90bc71ed04d/
+2026-12-02 06:43:31,AMOS,url,https://nimbus-58.com/api/metrics/run?event=stager,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/d68591d1756df2d4971909fce4e479364d9d47ab1f7b33b510ead90bc71ed04d/
+2026-12-02 05:56:02,ContagiousDrop,url,https://nine-demo-nu.vercel.app/api/settings/linux,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064574/
+2026-12-02 05:56:02,ContagiousDrop,url,https://nine-demo-nu.vercel.app/api/settings/mac,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064573/
+2026-12-02 05:56:03,ContagiousDrop,url,https://nine-demo-nu.vercel.app/api/settings/windows,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064575/
+2026-12-02 07:22:52,WARDENStealer,url,https://nyxbyte.website/,,https://threatfox.abuse.ch/ioc/2065274/
 2026-12-01 21:30:57,Unknown malware,url,https://ome99.net/,#ClickFix,https://clickfix.carsonww.com/domains/ome99.net
-2026-12-01 07:42:50,CASTLELOADER,url,https://onimle.com/88b7a6d9-65ab-5467-b09e-20193b9ab968,#c2-settings-endpoint #chacha20,https://threatfox.abuse.ch/ioc/2062589/
-2026-12-01 07:42:49,CASTLELOADER,url,https://onimle.com/b03f2267-bcc3-5374-a99b-a1537a7341f5/timer1,#stager-shellcode-xor,https://threatfox.abuse.ch/ioc/2062590/
 2026-12-01 21:30:57,Unknown malware,url,https://papeleletra.com.br/,#ClickFix,https://clickfix.carsonww.com/domains/papeleletra.com.br
+2026-12-02 12:56:07,Unknown malware,url,https://pastebin.com/raw/ES6rPRLy,#Android #dead-drop #Dropper #KIO #PrivaraUnmask,https://tajapps.com/research/kio001.html#sample-f86c906a
 2026-12-01 22:00:57,Unknown malware,url,https://physiotherapie-online.de/,#ClickFix,https://clickfix.carsonww.com/domains/physiotherapie-online.de
-2026-12-01 01:30:51,Unknown malware,url,https://pilarfernandezmanager.com/,#ClickFix,https://clickfix.carsonww.com/domains/pilarfernandezmanager.com
-2026-12-01 07:43:38,Unknown Stealer,url,https://plugin-tool.pro/,#Fake-installer #somatrelia,https://www.virustotal.com/gui/url/81dd4587b71bfe4c38c355b94c58705e8d38d0cbdaf08a0d5c8d20c914536189
-2026-12-01 07:43:34,Unknown Stealer,url,https://plugin-tool.pro/aiplug/fcakdkh6,#Fake-installer #somatrelia,https://www.virustotal.com/gui/url/81dd4587b71bfe4c38c355b94c58705e8d38d0cbdaf08a0d5c8d20c914536189
-2026-12-01 07:43:35,Unknown Stealer,url,https://plugin-tool.pro/aiplug/xjq68gw6,#Fake-installer #somatrelia,https://www.virustotal.com/gui/url/81dd4587b71bfe4c38c355b94c58705e8d38d0cbdaf08a0d5c8d20c914536189
-2026-12-01 07:43:37,Unknown Stealer,url,https://plugin-tool.pro/aiplug/xz8uics9bksl,#Fake-installer #somatrelia,https://www.virustotal.com/gui/url/81dd4587b71bfe4c38c355b94c58705e8d38d0cbdaf08a0d5c8d20c914536189
-2026-12-01 22:35:20,ContagiousDrop,url,https://present.s.gy/demo1,#ContagiousInterview #DPRK #fake-job #shortlink,https://threatfox.abuse.ch/ioc/2064588/
-2026-12-01 22:35:20,ContagiousDrop,url,https://present.s.gy/demo2,#ContagiousInterview #DPRK #fake-job #shortlink,https://threatfox.abuse.ch/ioc/2064590/
-2026-12-01 22:35:20,ContagiousDrop,url,https://present.s.gy/demo3,#ContagiousInterview #DPRK #fake-job #shortlink,https://threatfox.abuse.ch/ioc/2064591/
-2026-12-01 09:30:58,Unknown malware,url,https://quranfuture.com/,#ClickFix,https://clickfix.carsonww.com/domains/quranfuture.com
-2026-12-01 22:35:20,ContagiousDrop,url,https://rareevo-mvp-core.vercel.app/api/settings/linux,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064580/
-2026-12-01 22:35:20,ContagiousDrop,url,https://rareevo-mvp-core.vercel.app/api/settings/mac,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064579/
-2026-12-01 22:35:20,ContagiousDrop,url,https://rareevo-mvp-core.vercel.app/api/settings/windows,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064581/
+2026-12-02 05:55:54,ContagiousDrop,url,https://present.s.gy/demo1,#ContagiousInterview #DPRK #fake-job #shortlink,https://threatfox.abuse.ch/ioc/2064588/
+2026-12-02 05:55:54,ContagiousDrop,url,https://present.s.gy/demo2,#ContagiousInterview #DPRK #fake-job #shortlink,https://threatfox.abuse.ch/ioc/2064590/
+2026-12-02 05:55:53,ContagiousDrop,url,https://present.s.gy/demo3,#ContagiousInterview #DPRK #fake-job #shortlink,https://threatfox.abuse.ch/ioc/2064591/
+2026-12-02 13:31:52,ContagiousDrop,url,https://r-apireq.vercel.app/api/settings/linux,#ContagiousInterview #vscode #vscode-tasks-folderOpen,https://www.threatlocker.com/blog/malicious-vs-code-tasks-json-abuse-enables-multi-stage-infostealer-deployment
+2026-12-02 13:31:52,ContagiousDrop,url,https://r-apireq.vercel.app/api/settings/mac,#ContagiousInterview #vscode #vscode-tasks-folderOpen,https://www.threatlocker.com/blog/malicious-vs-code-tasks-json-abuse-enables-multi-stage-infostealer-deployment
+2026-12-02 13:31:51,ContagiousDrop,url,https://r-apireq.vercel.app/api/settings/windows,#ContagiousInterview #vscode #vscode-tasks-folderOpen,https://www.threatlocker.com/blog/malicious-vs-code-tasks-json-abuse-enables-multi-stage-infostealer-deployment
+2026-12-02 05:55:59,ContagiousDrop,url,https://rareevo-mvp-core.vercel.app/api/settings/linux,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064580/
+2026-12-02 05:55:59,ContagiousDrop,url,https://rareevo-mvp-core.vercel.app/api/settings/mac,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064579/
+2026-12-02 05:55:57,ContagiousDrop,url,https://rareevo-mvp-core.vercel.app/api/settings/windows,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064581/
 2026-12-01 22:00:57,Unknown malware,url,https://revealedd.com/,#ClickFix,https://clickfix.carsonww.com/domains/revealedd.com
-2026-12-01 02:12:39,WARDENStealer,url,https://robwejf.org/,,https://threatfox.abuse.ch/ioc/2062560/
-2026-12-01 07:06:33,WARDENStealer,url,https://rockstarr.work/,,https://threatfox.abuse.ch/ioc/2063055/
 2026-12-01 18:16:02,Unknown malware,url,https://sanziyy.com/input,#Android #Japan #PrivaraUnmask,https://tajapps.com/research/japan-impersonation.html#sample-a8a0364b
-2026-12-01 02:12:40,WARDENStealer,url,https://shiitaketech.website/,,https://threatfox.abuse.ch/ioc/2062563/
+2026-12-02 06:43:33,AMOS,url,https://shelter51.com/api/metrics/run?event=pasted,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/adbf4c3878e87b93ec76fb166e51dee95c8065724e448ae738b6bfa8cd7f87c8/
+2026-12-02 06:43:33,AMOS,url,https://shelter51.com/api/metrics/run?event=stager,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/adbf4c3878e87b93ec76fb166e51dee95c8065724e448ae738b6bfa8cd7f87c8/
 2026-12-01 22:30:57,Unknown malware,url,https://skillbridgelimited.com/,#ClickFix,https://clickfix.carsonww.com/domains/skillbridgelimited.com
-2026-12-01 07:43:00,Unknown Loader,url,https://sltnnt.ru/cdn/v2/9f4e7a2c1b8d.png,#jar #krypton #minecraft #SilentNet,https://bazaar.abuse.ch/sample/56002b2bf21427afc8d603de500c4f38064e46dacdf9add9381015fdb306a2d0/
-2026-12-01 07:43:00,Unknown Stealer,url,https://sltnnt.ru/shard/submitMinecraftLog,#jar #krypton #minecraft #SilentNet,https://bazaar.abuse.ch/sample/56002b2bf21427afc8d603de500c4f38064e46dacdf9add9381015fdb306a2d0/
-2026-12-01 02:17:42,WARDENStealer,url,https://sosyn-hq.mom/,,https://threatfox.abuse.ch/ioc/2062583/
-2026-12-01 02:12:39,WARDENStealer,url,https://sosyn-tech.mom/,,https://threatfox.abuse.ch/ioc/2062562/
-2026-12-01 22:35:20,ContagiousDrop,url,https://spherity-platform-11.vercel.app/api/settings/linux,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064583/
-2026-12-01 22:35:20,ContagiousDrop,url,https://spherity-platform-11.vercel.app/api/settings/mac,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064582/
-2026-12-01 22:35:20,ContagiousDrop,url,https://spherity-platform-11.vercel.app/api/settings/windows,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064584/
+2026-12-02 05:55:56,ContagiousDrop,url,https://spherity-platform-11.vercel.app/api/settings/linux,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064583/
+2026-12-02 05:55:57,ContagiousDrop,url,https://spherity-platform-11.vercel.app/api/settings/mac,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064582/
+2026-12-02 05:55:56,ContagiousDrop,url,https://spherity-platform-11.vercel.app/api/settings/windows,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064584/
+2026-12-02 06:45:12,Unknown Stealer,url,https://ssload.cc/.key,#c2 #Loader #ps1 #stealer,https://bazaar.abuse.ch/sample/ae3562fe5a110f3504dd26b86695503c64dc345c8d8803d777aeb9e6a53cfcd6/
+2026-12-02 06:44:55,Unknown Stealer,url,https://ssload.cc/SecurityService.enc,#Loader #PayloadDelivery #ps1 #stealer,https://bazaar.abuse.ch/sample/33a805029cce74ba5e3fbf78ddcff94ead39903a96c34edda05b87ad7265cff7/
+2026-12-02 06:45:15,Unknown Stealer,url,https://sspanelload.com/.key,#c2 #Loader #ps1 #stealer,https://bazaar.abuse.ch/sample/ae3562fe5a110f3504dd26b86695503c64dc345c8d8803d777aeb9e6a53cfcd6/
+2026-12-02 06:45:01,Unknown Stealer,url,https://sspanelload.com/SecurityService.enc,#Loader #PayloadDelivery #ps1 #stealer,https://bazaar.abuse.ch/sample/33a805029cce74ba5e3fbf78ddcff94ead39903a96c34edda05b87ad7265cff7/
+2026-12-02 06:45:09,Unknown Stealer,url,https://sspanelload.com/eg/.key,#c2 #Loader #ps1 #stealer,https://bazaar.abuse.ch/sample/ae3562fe5a110f3504dd26b86695503c64dc345c8d8803d777aeb9e6a53cfcd6/
+2026-12-02 06:45:18,Unknown Stealer,url,https://sspanelload.com/eg/SecurityService.enc,#Loader #PayloadDelivery #ps1 #stealer,https://bazaar.abuse.ch/sample/ae3562fe5a110f3504dd26b86695503c64dc345c8d8803d777aeb9e6a53cfcd6/
 2026-12-01 22:30:57,Unknown malware,url,https://steelcraft-nw.org/,#ClickFix,https://clickfix.carsonww.com/domains/steelcraft-nw.org
-2026-12-01 03:30:51,Unknown malware,url,https://steelsupplier.in/,#ClickFix,https://clickfix.carsonww.com/domains/steelsupplier.in
 2026-12-01 18:55:47,SmartApeSG,url,https://stibnitebarrow.info/redirect/permission-build.js,#SmartApeSG,https://threatfox.abuse.ch/ioc/2064296/
+2026-12-02 06:43:34,AMOS,url,https://stratos30.com/api/metrics/run?event=pasted,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/d68591d1756df2d4971909fce4e479364d9d47ab1f7b33b510ead90bc71ed04d/
+2026-12-02 06:43:34,AMOS,url,https://stratos30.com/api/metrics/run?event=stager,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/d68591d1756df2d4971909fce4e479364d9d47ab1f7b33b510ead90bc71ed04d/
+2026-12-02 06:44:51,Unknown Stealer,url,https://subload.cc/.key,#c2 #Loader #ps1 #stealer,https://bazaar.abuse.ch/sample/33a805029cce74ba5e3fbf78ddcff94ead39903a96c34edda05b87ad7265cff7/
+2026-12-02 06:45:04,Unknown Stealer,url,https://subload.cc/SecurityService.enc,#Loader #PayloadDelivery #ps1 #stealer,https://bazaar.abuse.ch/sample/33a805029cce74ba5e3fbf78ddcff94ead39903a96c34edda05b87ad7265cff7/
+2026-12-02 06:45:11,Unknown Stealer,url,https://subload.cc/eg/.key,#c2 #Loader #ps1 #stealer,https://bazaar.abuse.ch/sample/ae3562fe5a110f3504dd26b86695503c64dc345c8d8803d777aeb9e6a53cfcd6/
+2026-12-02 06:44:54,Unknown Stealer,url,https://subload.cc/eg/SecurityService.enc,#Loader #PayloadDelivery #ps1 #stealer,https://bazaar.abuse.ch/sample/33a805029cce74ba5e3fbf78ddcff94ead39903a96c34edda05b87ad7265cff7/
+2026-12-02 06:45:13,Unknown Stealer,url,https://subload.my/.key,#c2 #Loader #ps1 #stealer,https://bazaar.abuse.ch/sample/ae3562fe5a110f3504dd26b86695503c64dc345c8d8803d777aeb9e6a53cfcd6/
+2026-12-02 06:44:58,Unknown Stealer,url,https://subload.my/SecurityService.enc,#Loader #PayloadDelivery #ps1 #stealer,https://bazaar.abuse.ch/sample/33a805029cce74ba5e3fbf78ddcff94ead39903a96c34edda05b87ad7265cff7/
 2026-12-01 22:30:57,Unknown malware,url,https://sunwinzez.com/,#ClickFix,https://clickfix.carsonww.com/domains/sunwinzez.com
-2026-12-01 07:42:42,NetSupportManager RAT,url,https://suyson.com/XSekAKD322445k2i/default,#netsupport-manager #silent-install,https://threatfox.abuse.ch/ioc/2062599/
-2026-12-01 22:35:19,BeaverTail,url,https://test-demo-red.vercel.app/api,#BeaverTail #ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064571/
-2026-12-01 07:43:33,Unknown Stealer,url,https://thisisafalsepositive.st/shard/prefireMc,#anubis #jar #minecraft #SilentNet,https://bazaar.abuse.ch/sample/f0e247a0bbc150e4f83dff98a6455bfc36f01d9974cab8ec42bfbd4d0856bd0f/
-2026-12-01 04:43:47,WARDENStealer,url,https://turritopsislabs.website/,,https://threatfox.abuse.ch/ioc/2062857/
-2026-12-01 02:12:39,WARDENStealer,url,https://ufaufarew1.org/,,https://threatfox.abuse.ch/ioc/2062561/
-2026-12-01 03:30:51,Unknown malware,url,https://ultimateshortrentals.com/,#ClickFix,https://clickfix.carsonww.com/domains/ultimateshortrentals.com
+2026-12-02 06:45:16,Unknown Stealer,url,https://suplol.my/.key,#c2 #Loader #ps1 #stealer,https://bazaar.abuse.ch/sample/ae3562fe5a110f3504dd26b86695503c64dc345c8d8803d777aeb9e6a53cfcd6/
+2026-12-02 06:45:05,Unknown Stealer,url,https://suplol.my/SecurityService.enc,#Loader #PayloadDelivery #ps1 #stealer,https://bazaar.abuse.ch/sample/33a805029cce74ba5e3fbf78ddcff94ead39903a96c34edda05b87ad7265cff7/
+2026-12-02 13:31:55,TangleBot,url,https://t.me/unkppapeppappe,#Android #PrivaraUnmask #TangleBot #telegram,https://tajapps.com/research/tanglebot.html
+2026-12-02 05:56:03,BeaverTail,url,https://test-demo-red.vercel.app/api,#BeaverTail #ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064571/
+2026-12-02 06:43:35,AMOS,url,https://trekkernel4.com/api/metrics/run?event=pasted,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/e9d0f75faaf0c2785f5706a21813ce5221636a2a3f0dc433108aa4281e287b8d/
+2026-12-02 06:43:35,AMOS,url,https://trekkernel4.com/api/metrics/run?event=stager,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/e9d0f75faaf0c2785f5706a21813ce5221636a2a3f0dc433108aa4281e287b8d/
 2026-12-01 19:29:24,WARDENStealer,url,https://uroker.casa/,,https://threatfox.abuse.ch/ioc/2064316/
 2026-12-01 22:55:50,SmartApeSG,url,https://verbenahenge.net/redirect/permission-build.js,#SmartApeSG,https://threatfox.abuse.ch/ioc/2064607/
-2026-12-01 03:30:51,Unknown malware,url,https://webuyhousesfastforcashflorida.com/,#ClickFix,https://clickfix.carsonww.com/domains/webuyhousesfastforcashflorida.com
+2026-12-02 06:43:37,AMOS,url,https://verse-38.com/api/metrics/run?event=pasted,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/adbf4c3878e87b93ec76fb166e51dee95c8065724e448ae738b6bfa8cd7f87c8/
+2026-12-02 06:43:37,AMOS,url,https://verse-38.com/api/metrics/run?event=stager,#Amos #ClickFix #Foxveil #macOS,https://bazaar.abuse.ch/sample/adbf4c3878e87b93ec76fb166e51dee95c8065724e448ae738b6bfa8cd7f87c8/
+2026-12-02 03:55:27,WARDENStealer,url,https://vinip-xup.mom/,,https://threatfox.abuse.ch/ioc/2064904/
+2026-12-02 07:37:50,WARDENStealer,url,https://voovvv.cc/,,https://threatfox.abuse.ch/ioc/2065286/
+2026-12-02 13:31:55,TrickMo,url,https://vpnlocal.app/apk,#Android #PrivaraUnmask #TrickMo,https://tajapps.com/research/trickmo.html
 2026-12-02 01:00:57,Unknown malware,url,https://www.zahnarztpraxis-elkhaldi.de/,#ClickFix,https://clickfix.carsonww.com/domains/www.zahnarztpraxis-elkhaldi.de
-2026-12-01 02:17:41,WARDENStealer,url,https://wxhd-gree.com/,,https://threatfox.abuse.ch/ioc/2062582/
-2026-12-01 22:35:20,ContagiousDrop,url,https://xorvanta-mvp.vercel.app/api/settings/linux,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064586/
-2026-12-01 22:35:20,ContagiousDrop,url,https://xorvanta-mvp.vercel.app/api/settings/mac,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064585/
-2026-12-01 22:35:20,ContagiousDrop,url,https://xorvanta-mvp.vercel.app/api/settings/windows,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064587/
-2026-12-01 02:12:39,WARDENStealer,url,https://yatewe.org/,,https://threatfox.abuse.ch/ioc/2062557/
+2026-12-02 05:55:56,ContagiousDrop,url,https://xorvanta-mvp.vercel.app/api/settings/linux,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064586/
+2026-12-02 05:55:55,ContagiousDrop,url,https://xorvanta-mvp.vercel.app/api/settings/mac,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064585/
+2026-12-02 05:55:55,ContagiousDrop,url,https://xorvanta-mvp.vercel.app/api/settings/windows,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064587/
+2026-12-02 06:32:32,WARDENStealer,url,https://yodprokl0112.com/,,https://threatfox.abuse.ch/ioc/2065095/
