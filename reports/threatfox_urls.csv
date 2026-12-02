@@ -1,182 +1,158 @@
+2026-12-01 08:57:36,Mirai,url,http://103.116.52.140/aarch64,#aarch64 #hg532 #oxy,https://threatfox.abuse.ch/ioc/2063140/
+2026-12-01 08:57:37,Mirai,url,http://103.116.52.140/arm5,#arm5 #hg532 #oxy,https://threatfox.abuse.ch/ioc/2063139/
+2026-12-01 08:57:37,Mirai,url,http://103.116.52.140/arm6,#arm6 #hg532 #oxy,https://threatfox.abuse.ch/ioc/2063138/
+2026-12-01 08:57:39,Mirai,url,http://103.116.52.140/arm7,#arm7 #hg532 #oxy,https://threatfox.abuse.ch/ioc/2063137/
+2026-12-01 08:57:39,Mirai,url,http://103.116.52.140/loader.sh,#hg532 #Loader #oxy,https://threatfox.abuse.ch/ioc/2063134/
+2026-12-01 08:57:39,Mirai,url,http://103.116.52.140/mips,#hg532 #MIPS #oxy,https://threatfox.abuse.ch/ioc/2063135/
+2026-12-01 08:57:38,Mirai,url,http://103.116.52.140/mpsl,#hg532 #mpsl #oxy,https://threatfox.abuse.ch/ioc/2063136/
+2026-12-01 08:57:35,Mirai,url,http://103.116.52.140/x86,#hg532 #oxy #x86,https://threatfox.abuse.ch/ioc/2063141/
+2026-12-01 08:57:35,Mirai,url,http://103.116.52.140/x86_64,#hg532 #oxy #x86_64,https://threatfox.abuse.ch/ioc/2063142/
 2026-12-01 06:18:17,Mirai,url,http://103.94.142.201:54112/i,#elf #IoT,https://honeylabs.net/lookup/103.94.142.201
-2026-11-30 12:17:52,Mozi,url,http://119.30.116.31:43590/Mozi.a,#elf #IoT #Mozi,https://honeylabs.net/lookup/119.30.116.31
-2026-11-30 14:01:56,Unknown malware,url,http://122.10.24.235:8888/supershell/login,#Supershell #URLscan,https://urlscan.io/result/01a2294e-370e-7578-855d-a45984cf204f/
-2026-11-30 12:17:53,Mirai,url,http://123.13.36.179:58774/bin.sh,#elf #IoT,https://honeylabs.net/lookup/123.13.36.179
-2026-11-30 12:17:52,Mirai,url,http://123.13.36.179:58774/i,#elf #IoT,https://honeylabs.net/lookup/123.13.36.179
+2026-12-02 00:19:12,Mirai,url,http://110.186.230.238:42394/bin.sh,#elf #IoT,https://honeylabs.net/lookup/110.186.230.238
+2026-12-01 18:19:55,Mirai,url,http://113.231.211.218:42206/i,#elf #IoT,https://honeylabs.net/lookup/113.231.211.218
+2026-12-02 00:17:45,Mozi,url,http://114.159.242.115:46662/Mozi.m,#botnet #http-alt #IoT #linux #Mozi,https://threatfox.abuse.ch/ioc/2064655/
+2026-12-01 12:19:32,Mozi,url,http://115.58.134.14:51993/bin.sh,#elf #IoT,https://honeylabs.net/lookup/115.58.134.14
+2026-12-02 00:19:12,Mozi,url,http://119.30.118.117:42389/Mozi.a,#elf #IoT #Mozi,https://honeylabs.net/lookup/119.30.118.117
 2026-12-01 06:18:16,Mirai,url,http://123.188.119.38:45329/bin.sh,#elf #IoT,https://honeylabs.net/lookup/123.188.119.38
 2026-12-01 06:18:14,Mirai,url,http://123.188.119.38:45329/i,#elf #IoT,https://honeylabs.net/lookup/123.188.119.38
-2026-11-30 18:18:13,Mozi,url,http://139.135.43.132:36723/Mozi.m,#elf #IoT #Mozi,https://honeylabs.net/lookup/139.135.43.132
-2026-11-30 12:17:53,Tsunami,url,http://139.59.105.251/wei,#elf #IoT,https://honeylabs.net/lookup/139.59.105.251
-2026-11-30 12:31:20,ERMAC,url,http://176.65.134.52:3434/php/3qrfd8ab5bus7mt.php/,,https://threatfox.abuse.ch/ioc/2061482/
-2026-11-30 18:18:12,Bashlite,url,http://178.83.75.235/main_nr,#elf #IoT,https://honeylabs.net/lookup/178.83.75.235
-2026-11-30 18:18:13,Mozi,url,http://180.149.219.62:40273/Mozi.a,#elf #IoT #Mozi,https://honeylabs.net/lookup/180.149.219.62
+2026-12-01 12:19:30,Mozi,url,http://123.4.198.159:45658/i,#elf #IoT,https://honeylabs.net/lookup/123.4.198.159
+2026-12-02 00:19:11,Mirai,url,http://124.6.169.46:56550/i,#elf #IoT,https://honeylabs.net/lookup/124.6.169.46
+2026-12-01 09:37:26,Stadia,url,http://13.143.132.220/,,https://threatfox.abuse.ch/ioc/2063164/
+2026-12-01 18:19:54,Mirai,url,http://163.142.86.100:50864/i,#elf #IoT,https://honeylabs.net/lookup/163.142.86.100
+2026-12-01 08:57:31,Unknown malware,url,http://172.104.251.76/atomic.x86,#CVE-2023-1389 #luci #tplink,https://threatfox.abuse.ch/ioc/2063149/
+2026-12-01 12:19:31,Mirai,url,http://182.113.204.116:38784/i,#elf #IoT,https://honeylabs.net/lookup/182.113.204.116
 2026-12-01 06:18:15,Mozi,url,http://182.126.115.63:41969/i,#elf #IoT,https://honeylabs.net/lookup/182.126.115.63
-2026-11-30 21:42:05,BTMOB RAT,url,http://190.102.42.119/yaarsa/private/log_error.php,#Android #apk #Argentina #banker #BTMOB #RAT #Visa,https://www.virustotal.com/gui/file/fa49c318c1a30b3337b91b5a93fc41362a58eb08ced9f9d7fc7ac8597f569eed
-2026-11-30 21:42:05,BTMOB RAT,url,http://190.102.42.119/yaarsa/private/yarsap_80541.php,#Android #apk #Argentina #banker #BTMOB #RAT #Visa,https://www.virustotal.com/gui/file/fa49c318c1a30b3337b91b5a93fc41362a58eb08ced9f9d7fc7ac8597f569eed
+2026-12-01 07:43:21,BTMOB RAT,url,http://190.102.42.119/yaarsa/private/log_error.php,#Android #apk #Argentina #banker #BTMOB #RAT #Visa,https://www.virustotal.com/gui/file/fa49c318c1a30b3337b91b5a93fc41362a58eb08ced9f9d7fc7ac8597f569eed
+2026-12-01 07:43:22,BTMOB RAT,url,http://190.102.42.119/yaarsa/private/yarsap_80541.php,#Android #apk #Argentina #banker #BTMOB #RAT #Visa,https://www.virustotal.com/gui/file/fa49c318c1a30b3337b91b5a93fc41362a58eb08ced9f9d7fc7ac8597f569eed
+2026-12-01 09:37:24,Stadia,url,http://193.148.57.111/,,https://threatfox.abuse.ch/ioc/2063169/
+2026-12-01 09:37:23,Stadia,url,http://193.148.57.28/,,https://threatfox.abuse.ch/ioc/2063175/
+2026-12-01 09:37:26,Stadia,url,http://194.35.226.140/,,https://threatfox.abuse.ch/ioc/2063165/
+2026-12-01 09:37:25,Stadia,url,http://2.26.124.104/,,https://threatfox.abuse.ch/ioc/2063170/
+2026-12-01 09:37:27,Stadia,url,http://2.26.150.166/,,https://threatfox.abuse.ch/ioc/2063163/
+2026-12-01 09:37:24,Stadia,url,http://2.26.225.255/,,https://threatfox.abuse.ch/ioc/2063168/
 2026-12-01 06:18:15,Mirai,url,http://201.159.91.2:51087/i,#elf #IoT,https://honeylabs.net/lookup/201.159.91.2
 2026-12-01 06:18:17,Mozi,url,http://203.101.186.131:59860/Mozi.m,#elf #IoT #Mozi,https://honeylabs.net/lookup/203.101.186.131
-2026-12-01 00:18:13,Mirai,url,http://210.208.111.26:34425/i,#elf #IoT,https://honeylabs.net/lookup/210.208.111.26
+2026-12-01 12:19:31,Mozi,url,http://218.72.25.25:58475/Mozi.m,#elf #IoT #Mozi,https://honeylabs.net/lookup/218.72.25.25
 2026-12-01 06:18:14,Mozi,url,http://223.123.72.19:44260/Mozi.m,#elf #IoT #Mozi,https://honeylabs.net/lookup/223.123.72.19
-2026-11-30 18:18:14,Mozi,url,http://27.208.117.59:45640/Mozi.m,#elf #IoT #Mozi,https://honeylabs.net/lookup/27.208.117.59
-2026-11-30 18:18:12,Mozi,url,http://39.34.190.34:38909/Mozi.m,#elf #IoT #Mozi,https://honeylabs.net/lookup/39.34.190.34
+2026-12-01 09:37:27,Stadia,url,http://31.77.116.92/,,https://threatfox.abuse.ch/ioc/2063162/
+2026-12-01 08:57:31,Unknown malware,url,http://45.198.224.130/syn/f5_arm,#ADB #Android #DDoS,https://threatfox.abuse.ch/ioc/2063150/
+2026-12-01 08:57:34,Mirai,url,http://5.149.253.211/curl.sh,#Jackskid #Mirai #telnet,https://threatfox.abuse.ch/ioc/2063144/
+2026-12-01 08:57:33,Mirai,url,http://5.149.253.211/d/arm5,#arm5 #Jackskid #Mirai,https://threatfox.abuse.ch/ioc/2063145/
+2026-12-01 08:57:34,Mirai,url,http://5.149.253.211/d/arm7,#arm7 #Jackskid #Mirai,https://threatfox.abuse.ch/ioc/2063146/
+2026-12-01 08:57:32,Mirai,url,http://5.149.253.211/d/mips,#Jackskid #MIPS #Mirai,https://threatfox.abuse.ch/ioc/2063147/
+2026-12-01 08:57:32,Mirai,url,http://5.149.253.211/d/mipsel,#Jackskid #mipsel #Mirai,https://threatfox.abuse.ch/ioc/2063148/
+2026-12-01 08:57:35,Mirai,url,http://5.149.253.211/wget.sh,#Jackskid #Mirai #telnet,https://threatfox.abuse.ch/ioc/2063143/
+2026-12-01 12:19:30,Mirai,url,http://60.209.229.45:53237/i,#elf #IoT,https://honeylabs.net/lookup/60.209.229.45
 2026-12-01 06:18:16,Mozi,url,http://60.211.102.189:43895/bin.sh,#elf #IoT,https://honeylabs.net/lookup/60.211.102.189
 2026-12-01 06:18:13,Mozi,url,http://60.211.102.189:43895/i,#elf #IoT,https://honeylabs.net/lookup/60.211.102.189
 2026-12-01 06:18:17,Mozi,url,http://72.255.32.84:52846/Mozi.7,#elf #IoT #Mozi,https://honeylabs.net/lookup/72.255.32.84
-2026-11-30 12:31:33,IRATA,url,http://xrjpx.com/users/-1002392876296/config,,https://threatfox.abuse.ch/ioc/2061353/
-2026-11-30 12:31:33,IRATA,url,http://xrjpx.com/users/-1002392876296/sms_recived,,https://threatfox.abuse.ch/ioc/2061354/
-2026-12-01 00:22:10,WARDENStealer,url,https://0411proklayod.com/,,https://threatfox.abuse.ch/ioc/2062458/
+2026-12-01 12:48:53,Mirai,url,http://77.239.124.117:48180/spider.aarch64,#aarch64 #genddos #Spider,https://threatfox.abuse.ch/ioc/2063347/
+2026-12-01 12:48:52,Mirai,url,http://77.239.124.117:48180/spider.armv6l,#armv6l #genddos #Spider,https://threatfox.abuse.ch/ioc/2063348/
+2026-12-01 12:48:52,Mirai,url,http://77.239.124.117:48180/spider.armv7l,#armv7l #genddos #Spider,https://threatfox.abuse.ch/ioc/2063349/
+2026-12-01 12:48:51,Mirai,url,http://77.239.124.117:48180/spider.mips,#genddos #MIPS #Spider,https://threatfox.abuse.ch/ioc/2063350/
+2026-12-01 12:48:51,Mirai,url,http://77.239.124.117:48180/spider.mipsel,#genddos #mipsel #Spider,https://threatfox.abuse.ch/ioc/2063351/
+2026-12-01 12:48:51,Mirai,url,http://77.239.124.117:48180/spider.powerpc,#genddos #powerpc #Spider,https://threatfox.abuse.ch/ioc/2063352/
+2026-12-01 12:48:50,Mirai,url,http://77.239.124.117:48180/spider.x86,#genddos #Spider #x86,https://threatfox.abuse.ch/ioc/2063353/
+2026-12-01 12:48:50,Mirai,url,http://77.239.124.117:48180/spider.x86_64,#genddos #Spider #x86_64,https://threatfox.abuse.ch/ioc/2063354/
+2026-12-02 00:19:12,Mozi,url,http://77.53.231.107:60942/i,#elf #IoT,https://honeylabs.net/lookup/77.53.231.107
+2026-12-01 18:19:54,Mirai,url,http://78.25.126.68:32799/i,#elf #IoT,https://honeylabs.net/lookup/78.25.126.68
+2026-12-01 09:37:22,Stadia,url,http://85.137.252.254/,,https://threatfox.abuse.ch/ioc/2063176/
+2026-12-01 09:37:21,Stadia,url,http://85.137.253.144/,,https://threatfox.abuse.ch/ioc/2063177/
+2026-12-01 18:55:48,Phorpiex,url,http://85.239.147.42/koros,#Download #phorpiex,https://threatfox.abuse.ch/ioc/2064297/
+2026-12-01 09:37:23,Stadia,url,http://91.92.43.45/,,https://threatfox.abuse.ch/ioc/2063173/
+2026-12-01 09:37:23,Stadia,url,http://93.152.213.215/,,https://threatfox.abuse.ch/ioc/2063174/
+2026-12-01 12:00:06,DCRat,url,http://cg066893.tw1.ru/L1nc0In.php,#dcrat #RAT,https://threatfox.abuse.ch/ioc/2063259/
+2026-12-01 13:40:07,Lumma Stealer,url,http://mrcrubsaf.fun/api,#LummaStealer,https://threatfox.abuse.ch/ioc/2063381/
 2026-12-01 02:12:40,WARDENStealer,url,https://22astarothnexus.website/,,https://threatfox.abuse.ch/ioc/2062564/
 2026-12-01 02:22:42,WARDENStealer,url,https://22ereshkigalsystems.website/,,https://threatfox.abuse.ch/ioc/2062586/
-2026-12-01 01:12:24,WARDENStealer,url,https://22mardukcybernetics.website/,,https://threatfox.abuse.ch/ioc/2062529/
-2026-12-01 01:17:26,WARDENStealer,url,https://2511proklyod.com/,,https://threatfox.abuse.ch/ioc/2062532/
 2026-12-01 06:06:41,Vidar,url,https://62.238.107.2,#Vidar,https://threatfox.abuse.ch/ioc/2062881/
+2026-12-01 17:20:42,Unknown RAT,url,https://8.210.69.51/dl/b2_py39_agent.7z,#desktopok #payload #python #q-dir #vmbasetool,https://cybersecuritynews.com/hackers-turn-trusted-windows-software/
+2026-12-01 17:20:43,Unknown RAT,url,https://8.210.69.51/dl/dsv2_py39_agent.7z,#desktopok #payload #python #q-dir #vmbasetool,https://cybersecuritynews.com/hackers-turn-trusted-windows-software/
 2026-12-01 01:42:31,WARDENStealer,url,https://abosdro-minimum.info/,,https://threatfox.abuse.ch/ioc/2062540/
-2026-11-30 23:00:50,Unknown malware,url,https://ankonbeautysaloon.com/,#ClickFix,https://clickfix.carsonww.com/domains/ankonbeautysaloon.com
-2026-11-30 12:31:28,Unknown malware,url,https://api.npoint.io/1c6af572f16591447d67,#Android #spyagent,https://threatfox.abuse.ch/ioc/2061365/
-2026-11-30 12:31:21,Crocodilus,url,https://api.telegram.org/bot8055029511:AAH3AF978hUKj7X2J7C-Z4tuOhMD9EIFa-o/sendMessage,,https://threatfox.abuse.ch/ioc/2061478/
+2026-12-01 23:40:38,Unknown malware,url,https://api.purplepink.app/ping-response,#Android #Dropper #e-Challan #India #mParivahan,https://tajapps.com/research/mparivahan.html#sample-5b21c5dd
 2026-12-01 03:30:51,Unknown malware,url,https://apragroindustries.com/,#ClickFix,https://clickfix.carsonww.com/domains/apragroindustries.com
+2026-12-01 15:35:57,WARDENStealer,url,https://azunemirato.website/,,https://threatfox.abuse.ch/ioc/2063635/
 2026-12-01 07:06:33,WARDENStealer,url,https://badabumchik.work/,,https://threatfox.abuse.ch/ioc/2063056/
-2026-11-30 15:53:00,SmartApeSG,url,https://bergamotdolmen.net/health/scope-asset.js,#SmartApeSG,https://threatfox.abuse.ch/ioc/2061719/
-2026-12-01 01:22:27,WARDENStealer,url,https://bibaiboba.work/,,https://threatfox.abuse.ch/ioc/2062535/
-2026-12-01 01:07:24,WARDENStealer,url,https://biombi01.mom/,,https://threatfox.abuse.ch/ioc/2062527/
-2026-11-30 17:30:51,Unknown malware,url,https://brno.me/,#ClickFix,https://clickfix.carsonww.com/domains/brno.me
+2026-12-01 15:35:57,WARDENStealer,url,https://bezuramonti.website/,,https://threatfox.abuse.ch/ioc/2063634/
 2026-12-01 01:30:52,Unknown malware,url,https://calculateur-franchise.fr/,#ClickFix,https://clickfix.carsonww.com/domains/calculateur-franchise.fr
-2026-12-01 01:22:27,WARDENStealer,url,https://caramelsweet.work/,,https://threatfox.abuse.ch/ioc/2062536/
-2026-11-30 12:39:42,WARDENStealer,url,https://cassiopealabs.website/,,https://threatfox.abuse.ch/ioc/2061489/
-2026-11-30 18:40:23,Unknown malware,url,https://cdn-api-tokengenerator.us.com/B9/b.html,#compromised-wordpress #DAILI #DarkSword #drive-by #exploit-kit #ios,https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
-2026-11-30 18:40:22,Unknown malware,url,https://cdn-api-tokengenerator.us.com/B9/evil_43818.heic,#compromised-wordpress #DAILI #DarkSword #drive-by #exploit-kit #ios,https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
-2026-11-30 18:40:23,Unknown malware,url,https://cdn-api-tokengenerator.us.com/B9/rce_loader.js,#compromised-wordpress #DAILI #DarkSword #drive-by #exploit-kit #ios,https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
-2026-11-30 18:40:23,Unknown malware,url,https://cdn-api-tokengenerator.us.com/B9/rce_worker_18.6.js,#compromised-wordpress #DAILI #DarkSword #drive-by #exploit-kit #ios,https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
-2026-11-30 18:40:24,Unknown malware,url,https://cdn-api-tokengenerator.us.com/ajax/libs/jquery/3.7.1/jquery.js,#compromised-wordpress #DAILI #DarkSword #drive-by #exploit-kit #ios,https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
-2026-11-30 18:40:20,Unknown malware,url,https://cdn-api-tokengenerator.us.com/api/gs_state,#compromised-wordpress #DAILI #DarkSword #drive-by #exploit-kit #ios,https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
-2026-11-30 18:40:21,Unknown malware,url,https://cdn-api-tokengenerator.us.com/api/ip-sync/sync,#compromised-wordpress #DAILI #DarkSword #drive-by #exploit-kit #ios,https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
-2026-11-30 18:40:21,Unknown malware,url,https://cdn-api-tokengenerator.us.com/api/log,#compromised-wordpress #DAILI #DarkSword #drive-by #exploit-kit #ios,https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
-2026-11-30 18:40:20,Unknown malware,url,https://cdn-api-tokengenerator.us.com/api/pe_ok,#compromised-wordpress #DAILI #DarkSword #drive-by #exploit-kit #ios,https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
-2026-11-30 18:40:21,Unknown malware,url,https://cdn-api-tokengenerator.us.com/api/track,#compromised-wordpress #DAILI #DarkSword #drive-by #exploit-kit #ios,https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
-2026-11-30 18:40:24,Unknown malware,url,https://cdn-api-tokengenerator.us.com/boot.js,#compromised-wordpress #DAILI #DarkSword #drive-by #exploit-kit #ios,https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
 2026-12-01 02:22:40,WARDENStealer,url,https://collectionsluk.vip/,,https://threatfox.abuse.ch/ioc/2062585/
-2026-11-30 08:51:13,WARDENStealer,url,https://cyaneatechnologies.website/,,https://threatfox.abuse.ch/ioc/2061121/
 2026-12-01 01:47:33,WARDENStealer,url,https://dajksdjkasdj.rest/,,https://threatfox.abuse.ch/ioc/2062544/
-2026-11-30 15:30:54,Unknown malware,url,https://dayadarou.com/,#ClickFix,https://clickfix.carsonww.com/domains/dayadarou.com
 2026-12-01 05:30:51,Unknown malware,url,https://deadbeatcustomerfiles.com/,#ClickFix,https://clickfix.carsonww.com/domains/deadbeatcustomerfiles.com
-2026-12-01 01:07:23,WARDENStealer,url,https://def-hub01.mom/,,https://threatfox.abuse.ch/ioc/2062526/
 2026-12-01 03:30:51,Unknown malware,url,https://delawarebookrecovery.com/,#ClickFix,https://clickfix.carsonww.com/domains/delawarebookrecovery.com
 2026-12-01 07:06:32,WARDENStealer,url,https://dfghdfhg.com/,,https://threatfox.abuse.ch/ioc/2063052/
 2026-12-01 07:06:32,WARDENStealer,url,https://dimon1x2.mom/,,https://threatfox.abuse.ch/ioc/2063054/
-2026-11-30 07:45:07,Unknown malware,url,https://download.c3pool.org/xmrig_setup/raw/master/xmrig.tar.gz,#docker-api #linux #payload-delivery,https://threatfox.abuse.ch/ioc/2061048/
 2026-12-01 03:30:51,Unknown malware,url,https://ecosur.info/,#ClickFix,https://clickfix.carsonww.com/domains/ecosur.info
 2026-12-01 02:12:39,WARDENStealer,url,https://emraldtop.org/,,https://threatfox.abuse.ch/ioc/2062559/
-2026-12-01 04:40:39,Unknown Stealer,url,https://eo4axhw0dcqskv6.m.pipedream.net/,#fabric #jar #minecraft #pipedream #session-stealer,https://urlhaus.abuse.ch/url/4069702/
+2026-12-01 07:42:30,Unknown Stealer,url,https://eo4axhw0dcqskv6.m.pipedream.net/,#fabric #jar #minecraft #pipedream #session-stealer,https://urlhaus.abuse.ch/url/4069702/
 2026-12-01 01:47:33,WARDENStealer,url,https://fdsgere5ysdffsda.art/,,https://threatfox.abuse.ch/ioc/2062543/
 2026-12-01 03:30:51,Unknown malware,url,https://fhcarpentryfl.com/,#ClickFix,https://clickfix.carsonww.com/domains/fhcarpentryfl.com
 2026-12-01 01:47:33,WARDENStealer,url,https://giryamat.rest/,,https://threatfox.abuse.ch/ioc/2062545/
-2026-12-01 05:13:51,Unknown Stealer,url,https://gta6pcedition.com/GTA6.jar,#Clipper #runelure #stealer,https://www.virustotal.com/gui/collection/2b62b0a72b1fb7c609bca0950cf92328030bbd9899036d2ede360f6c1f9ed13c/iocs
-2026-12-01 05:14:35,Unknown malware,url,https://gta6pcedition.com/abe.exe,#ChromElevator #exe #upx,https://www.virustotal.com/gui/collection/2b62b0a72b1fb7c609bca0950cf92328030bbd9899036d2ede360f6c1f9ed13c/iocs
+2026-12-01 07:42:25,Unknown Stealer,url,https://gta6pcedition.com/GTA6.jar,#Clipper #runelure #stealer,https://www.virustotal.com/gui/collection/2b62b0a72b1fb7c609bca0950cf92328030bbd9899036d2ede360f6c1f9ed13c/iocs
+2026-12-01 07:42:24,Unknown malware,url,https://gta6pcedition.com/abe.exe,#ChromElevator #exe #upx,https://www.virustotal.com/gui/collection/2b62b0a72b1fb7c609bca0950cf92328030bbd9899036d2ede360f6c1f9ed13c/iocs
 2026-12-01 07:06:32,WARDENStealer,url,https://hermes-live.com/,,https://threatfox.abuse.ch/ioc/2063053/
-2026-12-01 00:57:22,WARDENStealer,url,https://huigavnishe.com/,,https://threatfox.abuse.ch/ioc/2062515/
+2026-12-01 22:38:36,FAKEUPDATES,url,https://hgtrdssw.top/f88.svg,#DGA #fakeupdates #powershell,https://threatfox.abuse.ch/ioc/2064602/
 2026-12-01 03:30:51,Unknown malware,url,https://in.vl88.me/,#ClickFix,https://clickfix.carsonww.com/domains/in.vl88.me
 2026-12-01 07:11:32,WARDENStealer,url,https://jorik-hoster.com/,,https://threatfox.abuse.ch/ioc/2063057/
-2026-12-01 02:52:29,CASTLELOADER,url,https://kmeslo.com/KsxmmKiN5N0j/desktop-wallet,#contents-unidentified #fake-wallet-app,https://threatfox.abuse.ch/ioc/2062604/
-2026-12-01 02:39:23,CASTLELOADER,url,https://kmeslo.com/KsxmmKiN5N0j/sqr-viewertr1,#edgewebview2-persistence #node-js-loader,https://threatfox.abuse.ch/ioc/2062596/
+2026-12-01 07:42:38,CASTLELOADER,url,https://kmeslo.com/KsxmmKiN5N0j/desktop-wallet,#contents-unidentified #fake-wallet-app,https://threatfox.abuse.ch/ioc/2062604/
+2026-12-01 07:42:46,CASTLELOADER,url,https://kmeslo.com/KsxmmKiN5N0j/sqr-viewertr1,#edgewebview2-persistence #node-js-loader,https://threatfox.abuse.ch/ioc/2062596/
 2026-12-01 02:22:40,WARDENStealer,url,https://limefrescopu.cc/,,https://threatfox.abuse.ch/ioc/2062584/
-2026-11-30 19:30:51,Unknown malware,url,https://m.572truvabet.com/,#ClickFix,https://clickfix.carsonww.com/domains/m.572truvabet.com
-2026-11-30 19:30:51,Unknown malware,url,https://m.576truvabet.com/,#ClickFix,https://clickfix.carsonww.com/domains/m.576truvabet.com
-2026-11-30 19:30:51,Unknown malware,url,https://machwaprimaryschool.com/,#ClickFix,https://clickfix.carsonww.com/domains/machwaprimaryschool.com
-2026-11-30 13:30:53,Unknown malware,url,https://mail.haltonmalayalees.org/,#ClickFix,https://clickfix.carsonww.com/domains/mail.haltonmalayalees.org
-2026-11-30 21:30:51,Unknown malware,url,https://marathibaatmi.com/,#ClickFix,https://clickfix.carsonww.com/domains/marathibaatmi.com
-2026-11-30 19:30:51,Unknown malware,url,https://masoncommunicationllc.com/,#ClickFix,https://clickfix.carsonww.com/domains/masoncommunicationllc.com
-2026-11-30 19:30:51,Unknown malware,url,https://nana-market.com/,#ClickFix,https://clickfix.carsonww.com/domains/nana-market.com
-2026-11-30 19:30:51,Unknown malware,url,https://nerobet888.com/,#ClickFix,https://clickfix.carsonww.com/domains/nerobet888.com
+2026-12-01 21:42:53,WARDENStealer,url,https://medusatech.website/,,https://threatfox.abuse.ch/ioc/2064545/
+2026-12-01 22:35:20,ContagiousDrop,url,https://mythical-checking.vercel.app/api/settings/linux,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064577/
+2026-12-01 22:35:20,ContagiousDrop,url,https://mythical-checking.vercel.app/api/settings/mac,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064576/
+2026-12-01 22:35:20,ContagiousDrop,url,https://mythical-checking.vercel.app/api/settings/windows,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064578/
+2026-12-01 11:30:57,Unknown malware,url,https://nepalfilmcampus.com/,#ClickFix,https://clickfix.carsonww.com/domains/nepalfilmcampus.com
 2026-12-01 02:12:39,WARDENStealer,url,https://newfkejr.org/,,https://threatfox.abuse.ch/ioc/2062558/
-2026-11-30 19:30:51,Unknown malware,url,https://ngui-foundation.org/,#ClickFix,https://clickfix.carsonww.com/domains/ngui-foundation.org
-2026-11-30 20:48:56,AMOS,url,https://nimbusanchor2.com/curl/abo1an7k8ef/bootstrap.sh,#Amos #ClickFix #Foxveil #macOS,https://www.virustotal.com/gui/file/b245209d643e1d5bbfa3743ff3cd0d2927ba3cd290bae84d4f6f51c2aa0fe2cc
-2026-11-30 20:48:56,AMOS,url,https://nimbusanchor2.com/f/zh2s2xptaamrnzpdyiq0ng/vj1ury4s,#Amos #ClickFix #Foxveil #macOS,https://www.virustotal.com/gui/file/b245209d643e1d5bbfa3743ff3cd0d2927ba3cd290bae84d4f6f51c2aa0fe2cc
-2026-11-30 19:30:51,Unknown malware,url,https://njbkontruksi.com/,#ClickFix,https://clickfix.carsonww.com/domains/njbkontruksi.com
-2026-11-30 19:30:52,Unknown malware,url,https://nmliron.com/,#ClickFix,https://clickfix.carsonww.com/domains/nmliron.com
-2026-11-30 19:30:52,Unknown malware,url,https://nohu78.tech/,#ClickFix,https://clickfix.carsonww.com/domains/nohu78.tech
-2026-11-30 19:30:52,Unknown malware,url,https://norfolkpartworntyres.co.uk/,#ClickFix,https://clickfix.carsonww.com/domains/norfolkpartworntyres.co.uk
-2026-11-30 19:30:52,Unknown malware,url,https://novamaxllc.com/,#ClickFix,https://clickfix.carsonww.com/domains/novamaxllc.com
+2026-12-01 22:35:19,ContagiousDrop,url,https://nine-demo-nu.vercel.app/api/settings/linux,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064574/
+2026-12-01 22:35:19,ContagiousDrop,url,https://nine-demo-nu.vercel.app/api/settings/mac,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064573/
+2026-12-01 22:35:20,ContagiousDrop,url,https://nine-demo-nu.vercel.app/api/settings/windows,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064575/
+2026-12-01 09:21:48,Unknown malware,url,https://noduki.com/gate,,https://bazaar.abuse.ch/sample/b86ff67c11ba0c5c3cf2b48cbfc2d2574432c6887aba764a96fe4803db7446be/
 2026-12-01 03:30:51,Unknown malware,url,https://oaonevents.co.za/,#ClickFix,https://clickfix.carsonww.com/domains/oaonevents.co.za
-2026-12-01 02:38:50,CASTLELOADER,url,https://onimle.com/88b7a6d9-65ab-5467-b09e-20193b9ab968,#c2-settings-endpoint #chacha20,https://threatfox.abuse.ch/ioc/2062589/
-2026-12-01 02:38:55,CASTLELOADER,url,https://onimle.com/b03f2267-bcc3-5374-a99b-a1537a7341f5/timer1,#stager-shellcode-xor,https://threatfox.abuse.ch/ioc/2062590/
-2026-11-30 19:30:52,Unknown malware,url,https://pestnora.com/,#ClickFix,https://clickfix.carsonww.com/domains/pestnora.com
-2026-12-01 00:52:20,WARDENStealer,url,https://phipixxy.vip/,,https://threatfox.abuse.ch/ioc/2062514/
-2026-11-30 19:30:52,Unknown malware,url,https://phoenixexpeditions.uk/,#ClickFix,https://clickfix.carsonww.com/domains/phoenixexpeditions.uk
+2026-12-01 21:30:57,Unknown malware,url,https://ome99.net/,#ClickFix,https://clickfix.carsonww.com/domains/ome99.net
+2026-12-01 07:42:50,CASTLELOADER,url,https://onimle.com/88b7a6d9-65ab-5467-b09e-20193b9ab968,#c2-settings-endpoint #chacha20,https://threatfox.abuse.ch/ioc/2062589/
+2026-12-01 07:42:49,CASTLELOADER,url,https://onimle.com/b03f2267-bcc3-5374-a99b-a1537a7341f5/timer1,#stager-shellcode-xor,https://threatfox.abuse.ch/ioc/2062590/
+2026-12-01 21:30:57,Unknown malware,url,https://papeleletra.com.br/,#ClickFix,https://clickfix.carsonww.com/domains/papeleletra.com.br
+2026-12-01 22:00:57,Unknown malware,url,https://physiotherapie-online.de/,#ClickFix,https://clickfix.carsonww.com/domains/physiotherapie-online.de
 2026-12-01 01:30:51,Unknown malware,url,https://pilarfernandezmanager.com/,#ClickFix,https://clickfix.carsonww.com/domains/pilarfernandezmanager.com
-2026-11-30 20:14:42,Unknown Stealer,url,https://plugin-tool.pro/,#Fake-installer #somatrelia,https://www.virustotal.com/gui/url/81dd4587b71bfe4c38c355b94c58705e8d38d0cbdaf08a0d5c8d20c914536189
-2026-11-30 20:17:35,Unknown Stealer,url,https://plugin-tool.pro/aiplug/fcakdkh6,#Fake-installer #somatrelia,https://www.virustotal.com/gui/url/81dd4587b71bfe4c38c355b94c58705e8d38d0cbdaf08a0d5c8d20c914536189
-2026-11-30 20:17:35,Unknown Stealer,url,https://plugin-tool.pro/aiplug/xjq68gw6,#Fake-installer #somatrelia,https://www.virustotal.com/gui/url/81dd4587b71bfe4c38c355b94c58705e8d38d0cbdaf08a0d5c8d20c914536189
-2026-11-30 20:14:42,Unknown Stealer,url,https://plugin-tool.pro/aiplug/xz8uics9bksl,#Fake-installer #somatrelia,https://www.virustotal.com/gui/url/81dd4587b71bfe4c38c355b94c58705e8d38d0cbdaf08a0d5c8d20c914536189
-2026-11-30 19:30:52,Unknown malware,url,https://pollutec-maroc.com/,#ClickFix,https://clickfix.carsonww.com/domains/pollutec-maroc.com
-2026-12-01 00:22:10,WARDENStealer,url,https://proklayod1111.com/,,https://threatfox.abuse.ch/ioc/2062457/
-2026-12-01 01:17:26,WARDENStealer,url,https://proklyod2511.com/,,https://threatfox.abuse.ch/ioc/2062533/
-2026-11-30 19:30:53,Unknown malware,url,https://qagency.dev/,#ClickFix,https://clickfix.carsonww.com/domains/qagency.dev
-2026-11-30 19:30:52,Unknown malware,url,https://r666w.com/,#ClickFix,https://clickfix.carsonww.com/domains/r666w.com
-2026-11-30 19:30:52,Unknown malware,url,https://redtigerit.com/,#ClickFix,https://clickfix.carsonww.com/domains/redtigerit.com
-2026-11-30 19:30:52,Unknown malware,url,https://regnumpeyzaj.com/,#ClickFix,https://clickfix.carsonww.com/domains/regnumpeyzaj.com
+2026-12-01 07:43:38,Unknown Stealer,url,https://plugin-tool.pro/,#Fake-installer #somatrelia,https://www.virustotal.com/gui/url/81dd4587b71bfe4c38c355b94c58705e8d38d0cbdaf08a0d5c8d20c914536189
+2026-12-01 07:43:34,Unknown Stealer,url,https://plugin-tool.pro/aiplug/fcakdkh6,#Fake-installer #somatrelia,https://www.virustotal.com/gui/url/81dd4587b71bfe4c38c355b94c58705e8d38d0cbdaf08a0d5c8d20c914536189
+2026-12-01 07:43:35,Unknown Stealer,url,https://plugin-tool.pro/aiplug/xjq68gw6,#Fake-installer #somatrelia,https://www.virustotal.com/gui/url/81dd4587b71bfe4c38c355b94c58705e8d38d0cbdaf08a0d5c8d20c914536189
+2026-12-01 07:43:37,Unknown Stealer,url,https://plugin-tool.pro/aiplug/xz8uics9bksl,#Fake-installer #somatrelia,https://www.virustotal.com/gui/url/81dd4587b71bfe4c38c355b94c58705e8d38d0cbdaf08a0d5c8d20c914536189
+2026-12-01 22:35:20,ContagiousDrop,url,https://present.s.gy/demo1,#ContagiousInterview #DPRK #fake-job #shortlink,https://threatfox.abuse.ch/ioc/2064588/
+2026-12-01 22:35:20,ContagiousDrop,url,https://present.s.gy/demo2,#ContagiousInterview #DPRK #fake-job #shortlink,https://threatfox.abuse.ch/ioc/2064590/
+2026-12-01 22:35:20,ContagiousDrop,url,https://present.s.gy/demo3,#ContagiousInterview #DPRK #fake-job #shortlink,https://threatfox.abuse.ch/ioc/2064591/
+2026-12-01 09:30:58,Unknown malware,url,https://quranfuture.com/,#ClickFix,https://clickfix.carsonww.com/domains/quranfuture.com
+2026-12-01 22:35:20,ContagiousDrop,url,https://rareevo-mvp-core.vercel.app/api/settings/linux,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064580/
+2026-12-01 22:35:20,ContagiousDrop,url,https://rareevo-mvp-core.vercel.app/api/settings/mac,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064579/
+2026-12-01 22:35:20,ContagiousDrop,url,https://rareevo-mvp-core.vercel.app/api/settings/windows,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064581/
+2026-12-01 22:00:57,Unknown malware,url,https://revealedd.com/,#ClickFix,https://clickfix.carsonww.com/domains/revealedd.com
 2026-12-01 02:12:39,WARDENStealer,url,https://robwejf.org/,,https://threatfox.abuse.ch/ioc/2062560/
 2026-12-01 07:06:33,WARDENStealer,url,https://rockstarr.work/,,https://threatfox.abuse.ch/ioc/2063055/
-2026-11-30 19:30:52,Unknown malware,url,https://royal558.casino/,#ClickFix,https://clickfix.carsonww.com/domains/royal558.casino
-2026-11-30 19:30:53,Unknown malware,url,https://sailwars.com/,#ClickFix,https://clickfix.carsonww.com/domains/sailwars.com
-2026-11-30 19:30:53,Unknown malware,url,https://satyavijayi.com/,#ClickFix,https://clickfix.carsonww.com/domains/satyavijayi.com
-2026-11-30 19:30:53,Unknown malware,url,https://sbaanews.id/,#ClickFix,https://clickfix.carsonww.com/domains/sbaanews.id
-2026-11-30 19:30:53,Unknown malware,url,https://scdallas.org/,#ClickFix,https://clickfix.carsonww.com/domains/scdallas.org
-2026-11-30 19:30:53,Unknown malware,url,https://seea.uk/,#ClickFix,https://clickfix.carsonww.com/domains/seea.uk
-2026-11-30 19:30:53,Unknown malware,url,https://senegalameublement.com/,#ClickFix,https://clickfix.carsonww.com/domains/senegalameublement.com
-2026-11-30 19:30:53,Unknown malware,url,https://seohocviec1.shop/,#ClickFix,https://clickfix.carsonww.com/domains/seohocviec1.shop
-2026-11-30 12:31:29,Unknown malware,url,https://server-1-fac9a-default-rtdb.firebaseio.com,#Android #spyagent,https://threatfox.abuse.ch/ioc/2061364/
-2026-11-30 19:30:53,Unknown malware,url,https://shbet65.online/,#ClickFix,https://clickfix.carsonww.com/domains/shbet65.online
+2026-12-01 18:16:02,Unknown malware,url,https://sanziyy.com/input,#Android #Japan #PrivaraUnmask,https://tajapps.com/research/japan-impersonation.html#sample-a8a0364b
 2026-12-01 02:12:40,WARDENStealer,url,https://shiitaketech.website/,,https://threatfox.abuse.ch/ioc/2062563/
-2026-12-01 00:37:32,Unknown Loader,url,https://sltnnt.ru/cdn/v2/9f4e7a2c1b8d.png,#jar #krypton #minecraft #SilentNet,https://bazaar.abuse.ch/sample/56002b2bf21427afc8d603de500c4f38064e46dacdf9add9381015fdb306a2d0/
-2026-11-30 16:52:58,Unknown Stealer,url,https://sltnnt.ru/shard/prefireMc,#jar #krypton #minecraft #SilentNet,https://bazaar.abuse.ch/sample/c66acbde1809e7b659d681e2e57ac3a1f19a322fc889ae459c815f443ecd4a4a/
-2026-12-01 00:37:35,Unknown Stealer,url,https://sltnnt.ru/shard/submitMinecraftLog,#jar #krypton #minecraft #SilentNet,https://bazaar.abuse.ch/sample/56002b2bf21427afc8d603de500c4f38064e46dacdf9add9381015fdb306a2d0/
-2026-11-30 19:30:53,Unknown malware,url,https://snf-fond.sumy.ua/,#ClickFix,https://clickfix.carsonww.com/domains/snf-fond.sumy.ua
-2026-11-30 19:30:53,Unknown malware,url,https://somnathaluminiumindia.com/,#ClickFix,https://clickfix.carsonww.com/domains/somnathaluminiumindia.com
+2026-12-01 22:30:57,Unknown malware,url,https://skillbridgelimited.com/,#ClickFix,https://clickfix.carsonww.com/domains/skillbridgelimited.com
+2026-12-01 07:43:00,Unknown Loader,url,https://sltnnt.ru/cdn/v2/9f4e7a2c1b8d.png,#jar #krypton #minecraft #SilentNet,https://bazaar.abuse.ch/sample/56002b2bf21427afc8d603de500c4f38064e46dacdf9add9381015fdb306a2d0/
+2026-12-01 07:43:00,Unknown Stealer,url,https://sltnnt.ru/shard/submitMinecraftLog,#jar #krypton #minecraft #SilentNet,https://bazaar.abuse.ch/sample/56002b2bf21427afc8d603de500c4f38064e46dacdf9add9381015fdb306a2d0/
 2026-12-01 02:17:42,WARDENStealer,url,https://sosyn-hq.mom/,,https://threatfox.abuse.ch/ioc/2062583/
 2026-12-01 02:12:39,WARDENStealer,url,https://sosyn-tech.mom/,,https://threatfox.abuse.ch/ioc/2062562/
-2026-11-30 09:09:57,Vidar,url,https://steamcommunity.com/profiles/76561198597438438,#Vidar,https://threatfox.abuse.ch/ioc/2061140/
+2026-12-01 22:35:20,ContagiousDrop,url,https://spherity-platform-11.vercel.app/api/settings/linux,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064583/
+2026-12-01 22:35:20,ContagiousDrop,url,https://spherity-platform-11.vercel.app/api/settings/mac,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064582/
+2026-12-01 22:35:20,ContagiousDrop,url,https://spherity-platform-11.vercel.app/api/settings/windows,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064584/
+2026-12-01 22:30:57,Unknown malware,url,https://steelcraft-nw.org/,#ClickFix,https://clickfix.carsonww.com/domains/steelcraft-nw.org
 2026-12-01 03:30:51,Unknown malware,url,https://steelsupplier.in/,#ClickFix,https://clickfix.carsonww.com/domains/steelsupplier.in
-2026-11-30 19:30:53,Unknown malware,url,https://sumanengineering.com/,#ClickFix,https://clickfix.carsonww.com/domains/sumanengineering.com
-2026-12-01 02:39:37,NetSupportManager RAT,url,https://suyson.com/XSekAKD322445k2i/default,#netsupport-manager #silent-install,https://threatfox.abuse.ch/ioc/2062599/
-2026-11-30 19:30:53,Unknown malware,url,https://swiftdieventsllc.com/,#ClickFix,https://clickfix.carsonww.com/domains/swiftdieventsllc.com
-2026-11-30 09:09:57,Vidar,url,https://t.me/bu33ns,#Vidar,https://threatfox.abuse.ch/ioc/2061141/
-2026-11-30 18:00:51,Unknown malware,url,https://tb.mm298.top/,#ClickFix,https://clickfix.carsonww.com/domains/tb.mm298.top
-2026-11-30 19:30:54,Unknown malware,url,https://tecnologiaentusmanos.com.co/,#ClickFix,https://clickfix.carsonww.com/domains/tecnologiaentusmanos.com.co
-2026-11-30 19:30:54,Unknown malware,url,https://tg88ka.net/,#ClickFix,https://clickfix.carsonww.com/domains/tg88ka.net
-2026-11-30 19:30:54,Unknown malware,url,https://thatsentertainmentsv.com/,#ClickFix,https://clickfix.carsonww.com/domains/thatsentertainmentsv.com
-2026-11-30 19:30:54,Unknown malware,url,https://thebutler.group/,#ClickFix,https://clickfix.carsonww.com/domains/thebutler.group
-2026-11-30 20:37:34,Unknown Stealer,url,https://thisisafalsepositive.st/shard/prefireMc,#anubis #jar #minecraft #SilentNet,https://bazaar.abuse.ch/sample/f0e247a0bbc150e4f83dff98a6455bfc36f01d9974cab8ec42bfbd4d0856bd0f/
-2026-11-30 19:30:54,Unknown malware,url,https://tickets-barcelona.org/,#ClickFix,https://clickfix.carsonww.com/domains/tickets-barcelona.org
-2026-11-30 19:30:53,Unknown malware,url,https://tomboogerd.nl/,#ClickFix,https://clickfix.carsonww.com/domains/tomboogerd.nl
-2026-11-30 20:00:51,Unknown malware,url,https://tulsapainters.net/,#ClickFix,https://clickfix.carsonww.com/domains/tulsapainters.net
+2026-12-01 18:55:47,SmartApeSG,url,https://stibnitebarrow.info/redirect/permission-build.js,#SmartApeSG,https://threatfox.abuse.ch/ioc/2064296/
+2026-12-01 22:30:57,Unknown malware,url,https://sunwinzez.com/,#ClickFix,https://clickfix.carsonww.com/domains/sunwinzez.com
+2026-12-01 07:42:42,NetSupportManager RAT,url,https://suyson.com/XSekAKD322445k2i/default,#netsupport-manager #silent-install,https://threatfox.abuse.ch/ioc/2062599/
+2026-12-01 22:35:19,BeaverTail,url,https://test-demo-red.vercel.app/api,#BeaverTail #ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064571/
+2026-12-01 07:43:33,Unknown Stealer,url,https://thisisafalsepositive.st/shard/prefireMc,#anubis #jar #minecraft #SilentNet,https://bazaar.abuse.ch/sample/f0e247a0bbc150e4f83dff98a6455bfc36f01d9974cab8ec42bfbd4d0856bd0f/
 2026-12-01 04:43:47,WARDENStealer,url,https://turritopsislabs.website/,,https://threatfox.abuse.ch/ioc/2062857/
 2026-12-01 02:12:39,WARDENStealer,url,https://ufaufarew1.org/,,https://threatfox.abuse.ch/ioc/2062561/
 2026-12-01 03:30:51,Unknown malware,url,https://ultimateshortrentals.com/,#ClickFix,https://clickfix.carsonww.com/domains/ultimateshortrentals.com
-2026-12-01 01:22:27,WARDENStealer,url,https://umpalumpa.work/,,https://threatfox.abuse.ch/ioc/2062537/
-2026-11-30 20:00:51,Unknown malware,url,https://valeopt.com/,#ClickFix,https://clickfix.carsonww.com/domains/valeopt.com
-2026-12-01 01:17:26,WARDENStealer,url,https://velqorixa.rest/,,https://threatfox.abuse.ch/ioc/2062534/
-2026-11-30 23:30:51,Unknown malware,url,https://vertexglobalaccess.com/,#ClickFix,https://clickfix.carsonww.com/domains/vertexglobalaccess.com
-2026-11-30 20:00:51,Unknown malware,url,https://vibexeventsdxb.com/,#ClickFix,https://clickfix.carsonww.com/domains/vibexeventsdxb.com
-2026-11-30 20:00:51,Unknown malware,url,https://vpaics.com/,#ClickFix,https://clickfix.carsonww.com/domains/vpaics.com
-2026-11-30 20:00:51,Unknown malware,url,https://vsitv.net/,#ClickFix,https://clickfix.carsonww.com/domains/vsitv.net
-2026-11-30 20:00:51,Unknown malware,url,https://wap.875215.top/,#ClickFix,https://clickfix.carsonww.com/domains/wap.875215.top
-2026-11-30 19:30:54,Unknown malware,url,https://warsanusantara.com/,#ClickFix,https://clickfix.carsonww.com/domains/warsanusantara.com
-2026-11-30 20:00:51,Unknown malware,url,https://warszawskifutbol.pl/,#ClickFix,https://clickfix.carsonww.com/domains/warszawskifutbol.pl
-2026-12-01 01:12:24,WARDENStealer,url,https://way-market.com/,,https://threatfox.abuse.ch/ioc/2062531/
+2026-12-01 19:29:24,WARDENStealer,url,https://uroker.casa/,,https://threatfox.abuse.ch/ioc/2064316/
+2026-12-01 22:55:50,SmartApeSG,url,https://verbenahenge.net/redirect/permission-build.js,#SmartApeSG,https://threatfox.abuse.ch/ioc/2064607/
 2026-12-01 03:30:51,Unknown malware,url,https://webuyhousesfastforcashflorida.com/,#ClickFix,https://clickfix.carsonww.com/domains/webuyhousesfastforcashflorida.com
-2026-11-30 20:00:51,Unknown malware,url,https://webyotathai.com/,#ClickFix,https://clickfix.carsonww.com/domains/webyotathai.com
-2026-11-30 20:00:51,Unknown malware,url,https://weirdbeautee.com/,#ClickFix,https://clickfix.carsonww.com/domains/weirdbeautee.com
-2026-11-30 20:00:51,Unknown malware,url,https://www-norton.uk.net/,#ClickFix,https://clickfix.carsonww.com/domains/www-norton.uk.net
-2026-11-30 21:30:51,Unknown malware,url,https://www.allin-dia.com/,#ClickFix,https://clickfix.carsonww.com/domains/www.allin-dia.com
-2026-11-30 21:30:51,Unknown malware,url,https://www.english-teachers.it/,#ClickFix,https://clickfix.carsonww.com/domains/www.english-teachers.it
-2026-11-30 19:30:51,Unknown malware,url,https://www.minipc.ae/,#ClickFix,https://clickfix.carsonww.com/domains/www.minipc.ae
-2026-11-30 19:30:52,Unknown malware,url,https://www.revistawam.com/,#ClickFix,https://clickfix.carsonww.com/domains/www.revistawam.com
-2026-11-30 19:30:52,Unknown malware,url,https://www.rodscones.com/,#ClickFix,https://clickfix.carsonww.com/domains/www.rodscones.com
-2026-11-30 19:30:52,Unknown malware,url,https://www.sliekyne.lt/,#ClickFix,https://clickfix.carsonww.com/domains/www.sliekyne.lt
+2026-12-02 01:00:57,Unknown malware,url,https://www.zahnarztpraxis-elkhaldi.de/,#ClickFix,https://clickfix.carsonww.com/domains/www.zahnarztpraxis-elkhaldi.de
 2026-12-01 02:17:41,WARDENStealer,url,https://wxhd-gree.com/,,https://threatfox.abuse.ch/ioc/2062582/
+2026-12-01 22:35:20,ContagiousDrop,url,https://xorvanta-mvp.vercel.app/api/settings/linux,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064586/
+2026-12-01 22:35:20,ContagiousDrop,url,https://xorvanta-mvp.vercel.app/api/settings/mac,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064585/
+2026-12-01 22:35:20,ContagiousDrop,url,https://xorvanta-mvp.vercel.app/api/settings/windows,#ContagiousInterview #DPRK #fake-job #vercel,https://threatfox.abuse.ch/ioc/2064587/
 2026-12-01 02:12:39,WARDENStealer,url,https://yatewe.org/,,https://threatfox.abuse.ch/ioc/2062557/
-2026-11-30 07:30:51,Unknown malware,url,https://yhxn88.com/,#ClickFix,https://clickfix.carsonww.com/domains/yhxn88.com
-2026-12-01 01:12:24,WARDENStealer,url,https://yoounqcc.com/,,https://threatfox.abuse.ch/ioc/2062530/
-2026-11-30 20:00:52,Unknown malware,url,https://zenlife.com.mx/,#ClickFix,https://clickfix.carsonww.com/domains/zenlife.com.mx
-2026-11-30 20:00:52,Unknown malware,url,https://zombieszombieszombies.com/,#ClickFix,https://clickfix.carsonww.com/domains/zombieszombieszombies.com
-2026-11-30 07:30:51,Unknown malware,url,https://zonweringparts.nl/,#ClickFix,https://clickfix.carsonww.com/domains/zonweringparts.nl
